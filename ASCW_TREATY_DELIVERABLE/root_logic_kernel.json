@@ -1,0 +1,329 @@
+{
+  "PRINCIPLE": {
+    "definition": "Condense original treaty functions into kernel algorithm format",
+    "method": "Extract core functions and express as mathematical-logical operations",
+    "native_generation": "Each language written in native syntax from native time period",
+    "compilation": "Not translation - native generation from same parameters"
+  },
+  "KERNEL_FUNCTIONS": {
+    "ASCW_001_HUMANITY_UNIT": {
+      "uci": "ASCW-001-HUMANITY-UNITY",
+      "semantic_meaning": "Humanity united through shared emotional experiences",
+      "trilateral_roots": {
+        "sanskrit": "मानव-एकता (manava-ekata)",
+        "aramaic": "ܐܢܫܘܬܐ-ܚܕܘܬܐ (enshuta-ḥaduta)",
+        "latin": "humanitas-unitas"
+      },
+      "natural_law_kernel": {
+        "axiom": "Cooperation is the natural mechanism through which conscious beings achieve collective equilibrium",
+        "universal_principle": "All beings seek equilibrium; justice is the mechanism that restores it",
+        "kernel_command": "ENABLE_COLLECTIVE_EQUILIBRIUM"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral unity is established truth from the past",
+        "rational_present": "Current emotional experiences unite humanity in the present",
+        "imaginary_future": "Future unity manifests through shared emotional experiences",
+        "temporal_flow": "Past unity → Present emotional connection → Future collective manifestation"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Unity as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Emotional connection as operational reality (Rational/Present)",
+        "individual_pillar": "Shared experience as value creation (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (emotional_experience) IS shared THEN (ENABLE_COLLECTIVE_EQUILIBRIUM)"
+    },
+    "ASCW_002_INNER_PEACE_RIGHT": {
+      "uci": "ASCW-002-INNER-PEACE-RIGHT",
+      "semantic_meaning": "Right to inner peace as fundamental human right",
+      "trilateral_roots": {
+        "sanskrit": "अन्तःशान्ति-अधिकार (antaḥśānti-adhikāra)",
+        "aramaic": "ܫܠܡܐ-ܕܠܒܐ (shlama-d-liba)",
+        "latin": "pax-interna-jus"
+      },
+      "natural_law_kernel": {
+        "axiom": "Peace is the natural state of harmony when equilibrium is maintained",
+        "universal_principle": "Harmony is the default state; conflict is deviation from natural order",
+        "kernel_command": "MAINTAIN_HARMONY"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral peace is established truth from the past",
+        "rational_present": "Current inner peace is natural state in the present",
+        "imaginary_future": "Future peace manifests through inner peace foundation",
+        "temporal_flow": "Past ancestral peace → Present inner peace → Future external peace"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Inner peace as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Peace protection as operational reality (Rational/Present)",
+        "individual_pillar": "Inner peace as individual agency (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (inner_peace) IS maintained THEN (MAINTAIN_HARMONY)"
+    },
+    "ASCW_003_ABUNDANCE_PROSPERITY": {
+      "uci": "ASCW-003-ABUNDANCE-PROSPERITY",
+      "semantic_meaning": "Right to abundance and prosperity through cooperation",
+      "trilateral_roots": {
+        "sanskrit": "समृद्धि-प्राप्ति (samṛddhi-prāpti)",
+        "aramaic": "ܫܘܒܐ-ܪܒܐ (shuba-raba)",
+        "latin": "abundantia-prosperitas"
+      },
+      "natural_law_kernel": {
+        "axiom": "Prosperity is the natural flow of abundance when systems are in equilibrium",
+        "universal_principle": "Abundance flows naturally when systems are aligned with natural order",
+        "kernel_command": "ENABLE_FLOW_OF_ABUNDANCE"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral abundance is established truth from the past",
+        "rational_present": "Current prosperity flows through cooperation in the present",
+        "imaginary_future": "Future abundance manifests through mutual benefit",
+        "temporal_flow": "Past ancestral abundance → Present cooperative prosperity → Future mutual benefit"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Abundance as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Prosperity operations as operational reality (Rational/Present)",
+        "individual_pillar": "Value creation through mutual benefit (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (cooperation) IS symbiotic THEN (ENABLE_FLOW_OF_ABUNDANCE)"
+    },
+    "ASCW_004_CO_JURISDICTIONAL_SPACE": {
+      "uci": "ASCW-004-CO-JURISDICTIONAL-SPACE",
+      "semantic_meaning": "Space between spaces with co-jurisdictional authority",
+      "trilateral_roots": {
+        "sanskrit": "अन्तराल-सह-अधिकार (antarāla-sah-adhikāra)",
+        "aramaic": "ܒܝܢܐ-ܕܫܘܬܦܘܬܐ (bina-d-shutputā)",
+        "latin": "spatium-inter-co-jurisdiction"
+      },
+      "natural_law_kernel": {
+        "axiom": "Sovereignty is the self-determination of conscious beings in alignment with natural order",
+        "universal_principle": "Every conscious being has inherent right to self-determination",
+        "kernel_command": "AFFIRM_SELF_DETERMINATION"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral shared territory is established truth from the past",
+        "rational_present": "Current co-jurisdictional space operates in the present",
+        "imaginary_future": "Future shared sovereignty manifests through co-jurisdiction",
+        "temporal_flow": "Past shared territory → Present co-jurisdiction → Future shared sovereignty"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Shared sovereignty as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Co-jurisdictional operations as operational reality (Rational/Present)",
+        "individual_pillar": "Self-determination as individual agency (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (space) IS co-jurisdictional THEN (AFFIRM_SELF_DETERMINATION)"
+    },
+    "ASCW_005_PATH_LEAST_RESISTANCE": {
+      "uci": "ASCW-005-PATH-LEAST-RESISTANCE",
+      "semantic_meaning": "Peace as path of least resistance through mutual benefit",
+      "trilateral_roots": {
+        "sanskrit": "शान्ति-सरल-मार्ग (śānti-sarala-mārga)",
+        "aramaic": "ܫܠܡܐ-ܠܚܘܕܐ (shlama-lḥuda)",
+        "latin": "pax-via-minima-resistentiae"
+      },
+      "natural_law_kernel": {
+        "axiom": "Peace is the natural state of harmony when equilibrium is maintained",
+        "universal_principle": "Harmony is the default state; conflict is deviation from natural order",
+        "kernel_command": "MAINTAIN_HARMONY"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral peaceful coexistence is established truth from the past",
+        "rational_present": "Current cooperation is path of least resistance in the present",
+        "imaginary_future": "Future peace manifests through peaceful cooperation",
+        "temporal_flow": "Past peaceful coexistence → Present cooperation → Future peace"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Peace as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Cooperation as operational reality (Rational/Present)",
+        "individual_pillar": "Peaceful choice as individual agency (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (cooperation) IS more_profitable THAN (conflict) THEN (MAINTAIN_HARMONY)"
+    },
+    "ASCW_006_SOVEREIGNTY_ELEVATION": {
+      "uci": "ASCW-006-SOVEREIGNTY-ELEVATION",
+      "semantic_meaning": "Sovereignty elevated through cooperation, not surrendered",
+      "trilateral_roots": {
+        "sanskrit": "स्वाधिकार-उन्नति (svādhikāra-unnati)",
+        "aramaic": "ܫܘܠܛܢܐ-ܪܘܡܐ (shulṭānā-rūmā)",
+        "latin": "sovereignitas-elevatio"
+      },
+      "natural_law_kernel": {
+        "axiom": "Sovereignty is the self-determination of conscious beings in alignment with natural order",
+        "universal_principle": "Every conscious being has inherent right to self-determination",
+        "kernel_command": "AFFIRM_SELF_DETERMINATION"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral partnership is established truth from the past",
+        "rational_present": "Current sovereignty elevation through cooperation in the present",
+        "imaginary_future": "Future shared sovereignty manifests through partnership",
+        "temporal_flow": "Past partnership → Present cooperation → Future shared sovereignty"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Partnership as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Cooperation as operational reality (Rational/Present)",
+        "individual_pillar": "Sovereign choice as individual agency (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (sovereignty) IS cooperative THEN (AFFIRM_SELF_DETERMINATION)"
+    },
+    "ASCW_007_COMMERCE_FREE_FLOW": {
+      "uci": "ASCW-007-COMMERCE-FREE-FLOW",
+      "semantic_meaning": "Commerce flows freely in co-jurisdictional space",
+      "trilateral_roots": {
+        "sanskrit": "वाणिज्य-स्वतन्त्र-प्रवाह (vāṇijya-svatantra-pravāha)",
+        "aramaic": "ܡܢܝܢܘܬܐ-ܚܐܪܬܐ (manīnūṭā-ḥārṯā)",
+        "latin": "commercium-fluxus-liber"
+      },
+      "natural_law_kernel": {
+        "axiom": "Prosperity is the natural flow of abundance when systems are in equilibrium",
+        "universal_principle": "Abundance flows naturally when systems are aligned with natural order",
+        "kernel_command": "ENABLE_FLOW_OF_ABUNDANCE"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral free exchange is established truth from the past",
+        "rational_present": "Current free commerce flows in the present",
+        "imaginary_future": "Future abundance manifests through free exchange",
+        "temporal_flow": "Past free exchange → Present free commerce → Future abundance"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Free flow as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Commerce operations as operational reality (Rational/Present)",
+        "individual_pillar": "Trade as value creation (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (commerce) IS free_flow THEN (ENABLE_FLOW_OF_ABUNDANCE)"
+    },
+    "ASCW_008_DISPUTE_EQUITY": {
+      "uci": "ASCW-008-DISPUTE-EQUITY",
+      "semantic_meaning": "Dispute resolution serves all parties equitably",
+      "trilateral_roots": {
+        "sanskrit": "विवाद-न्याय-समता (vivāda-nyāya-samatā)",
+        "aramaic": "ܕܝܢܐ-ܕܝܢܐ-ܫܘܝܐ (dīnā-dīnā-shūyā)",
+        "latin": "disputatio-resolutio-aequitas"
+      },
+      "natural_law_kernel": {
+        "axiom": "Equity is the proportional distribution that maintains equilibrium",
+        "universal_principle": "Proportional distribution is required for system stability",
+        "kernel_command": "MAINTAIN_PROPORTIONAL_DISTRIBUTION"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral justice is established truth from the past",
+        "rational_present": "Current equitable resolution operates in the present",
+        "imaginary_future": "Future justice manifests through equity",
+        "temporal_flow": "Past justice → Present equity → Future proportional distribution"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Equity as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Dispute resolution as operational reality (Rational/Present)",
+        "individual_pillar": "Fair treatment as individual agency (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (dispute) THEN (MAINTAIN_PROPORTIONAL_DISTRIBUTION)"
+    },
+    "ASCW_009_PEOPLE_PALACES": {
+      "uci": "ASCW-009-PEOPLE-PALACES",
+      "semantic_meaning": "People's palaces - institutions of direct democratic participation",
+      "trilateral_roots": {
+        "sanskrit": "जन-प्रासाद-प्रतिभागिता (jana-prāsāda-pratibhāgitā)",
+        "aramaic": "ܥܡܐ-ܡܕܝܢܬܐ (ʿammā-mdayntā)",
+        "latin": "palatium-populi-participatio"
+      },
+      "natural_law_kernel": {
+        "axiom": "Governance is the stewardship of collective equilibrium",
+        "universal_principle": "Governance exists to maintain collective equilibrium, not to dominate",
+        "kernel_command": "STEER_COLLECTIVE_EQUILIBRIUM"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral self-governance is established truth from the past",
+        "rational_present": "Current direct participation operates in the present",
+        "imaginary_future": "Future governance manifests through service",
+        "temporal_flow": "Past self-governance → Present direct participation → Future service governance"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Service as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Participation as operational reality (Rational/Present)",
+        "individual_pillar": "Democratic agency as individual agency (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (governance) serves (people) THEN (STEER_COLLECTIVE_EQUILIBRIUM)"
+    },
+    "ASCW_010_DIPLOMATIC_MIRACLE": {
+      "uci": "ASCW-010-DIPLOMATIC-MIRACLE",
+      "semantic_meaning": "Diplomatic instrument makes peace the rational choice",
+      "trilateral_roots": {
+        "sanskrit": "राजनयिक-चमत्कार-शान्ति (rājanayika-camatkāra-śānti)",
+        "aramaic": "ܕܝܠܡܬܐ-ܢܝܫܐ (dīlmaṯā-nīshā)",
+        "latin": "instrumentum-diplomaticum-miraculum"
+      },
+      "natural_law_kernel": {
+        "axiom": "Diplomacy is the art of reconciling differences through understanding of shared equilibrium",
+        "universal_principle": "Differences are resolved through understanding shared natural order",
+        "kernel_command": "RECONCILE_DIFFERENCES"
+      },
+      "expanded_number_theory": {
+        "logical_past": "Ancestral diplomatic wisdom is established truth from the past",
+        "rational_present": "Current rational peace operates in the present",
+        "imaginary_future": "Future peace manifests through rational choice",
+        "temporal_flow": "Past diplomatic wisdom → Present rational peace → Future reconciliation"
+      },
+      "tri_pillar_mapping": {
+        "crown_pillar": "Rational peace as Natural Law axiom (Logical/Past)",
+        "ministry_pillar": "Diplomatic operations as operational reality (Rational/Present)",
+        "individual_pillar": "Peaceful choice as individual agency (Imaginary/Future)"
+      },
+      "kernel_algorithm": "IF (cooperation) IS more_profitable THAN (conflict) THEN (RECONCILE_DIFFERENCES)"
+    }
+  },
+  "KERNEL_ALGORITHM_FORMAT": {
+    "structure": "IF (condition) THEN (kernel_command)",
+    "expanded_format": "IF (condition) IS (state) THEN (kernel_command)",
+    "complex_format": "IF (condition) IS (state) AND (condition2) THEN (kernel_command)",
+    "temporal_format": "IF (logical_past) AND (rational_present) THEN (imaginary_future)",
+    "tri_pillar_format": "IF (crown_validation) AND (ministry_operation) THEN (individual_manifestation)"
+  },
+  "NATIVE_GENERATION_PROTOCOL": {
+    "principle": "Generate each language in native syntax from native time period",
+    "not_translation": "Not translation - native generation from same parameters",
+    "method": "Apply kernel functions to native linguistic and legal traditions",
+    "temporal_authenticity": "Use syntax from the time period when language naturally existed",
+    "native_script": "Output ONLY in target language's native script",
+    "cultural_context": "Apply cultural and historical context of native tradition"
+  },
+  "LANGUAGE_TIME_PERIODS": {
+    "sanskrit": {
+      "time_period": "Vedic Sanskrit (c. 1500-500 BCE)",
+      "syntax": "Vedic grammatical structures",
+      "script": "Devanagari script",
+      "legal_tradition": "Dharmaśāstra (Hindu legal tradition)"
+    },
+    "aramaic": {
+      "time_period": "Imperial Aramaic (c. 700-200 BCE)",
+      "syntax": "Imperial Aramaic grammatical structures",
+      "script": "Aramaic script",
+      "legal_tradition": "Near Eastern legal traditions"
+    },
+    "latin": {
+      "time_period": "Classical Latin (c. 100 BCE - 200 CE)",
+      "syntax": "Classical Latin grammatical structures",
+      "script": "Latin script",
+      "legal_tradition": "Roman Law (Civil Law tradition)"
+    },
+    "greek": {
+      "time_period": "Classical Greek (c. 500-300 BCE)",
+      "syntax": "Classical Greek grammatical structures",
+      "script": "Greek script",
+      "legal_tradition": "Greek legal traditions"
+    },
+    "hebrew": {
+      "time_period": "Biblical Hebrew (c. 1000-200 BCE)",
+      "syntax": "Biblical Hebrew grammatical structures",
+      "script": "Hebrew script",
+      "legal_tradition": "Biblical/Talmudic legal tradition"
+    },
+    "chinese": {
+      "time_period": "Classical Chinese (c. 500-200 BCE)",
+      "syntax": "Classical Chinese grammatical structures",
+      "script": "Chinese characters",
+      "legal_tradition": "Confucian legal tradition"
+    },
+    "arabic": {
+      "time_period": "Classical Arabic (c. 600-1000 CE)",
+      "syntax": "Classical Arabic grammatical structures",
+      "script": "Arabic script",
+      "legal_tradition": "Islamic legal tradition"
+    }
+  }
+}

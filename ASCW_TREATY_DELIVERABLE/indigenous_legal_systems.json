@@ -1,0 +1,78 @@
+{
+  "NORTH_AMERICA": {
+    "Haudenosaunee": {
+      "principle": "Great Law of Peace - consensus governance",
+      "stability_module": "CONSENSUS_VS_MAJORITY",
+      "3D_focus": "Ecological integration with territory",
+      "4D_focus": "Ancestral continuity through clan systems"
+    },
+    "Lakota": {
+      "principle": "Mitakuye Oyasin - all are related",
+      "stability_module": "ECOLOGICAL_INTEGRATION_VS_SEPARATION",
+      "3D_focus": "Sacred relationship to land",
+      "4D_focus": "Ancestral ceremonies and protocols"
+    },
+    "Navajo": {
+      "principle": "Hozho - harmony and balance",
+      "stability_module": "RESTORATIVE_VS_PUNITIVE",
+      "3D_focus": "Beauty way of life",
+      "4D_focus": "Healing ceremonies and restoration"
+    }
+  },
+  "SOUTH_AMERICA": {
+    "Quechua": {
+      "principle": "Ayni - mutual reciprocity",
+      "stability_module": "RECIPROCITY_VS_EXTRACTION",
+      "3D_focus": "Agricultural cycles and Pachamama",
+      "4D_focus": "Ancestral wisdom keepers"
+    },
+    "Mapuche": {
+      "principle": "Az Mapu - territorial rights and autonomy",
+      "stability_module": "STEWARDSHIP_VS_OWNERSHIP",
+      "3D_focus": "Territorial stewardship",
+      "4D_focus": "Ancestral territorial memory"
+    }
+  },
+  "AFRICA": {
+    "Maasai": {
+      "principle": "Enkai - spiritual governance through elders",
+      "stability_module": "DISTRIBUTED_AUTHORITY_VS_CENTRALIZED",
+      "3D_focus": "Pastoral stewardship",
+      "4D_focus": "Age-set systems and oral tradition"
+    },
+    "Yoruba": {
+      "principle": "Ifá - divination and natural law",
+      "stability_module": "ANCESTRAL_CONTINUITY_VS_PRESENTISM",
+      "3D_focus": "Community harmony and balance",
+      "4D_focus": "Ancestral communication through Orisha"
+    }
+  },
+  "ASIA_PACIFIC": {
+    "Maori": {
+      "principle": "Tikanga - customary law and protocol",
+      "stability_module": "STEWARDSHIP_VS_OWNERSHIP",
+      "3D_focus": "Kaitiakitanga - guardianship",
+      "4D_focus": "Whakapapa - genealogical connection"
+    },
+    "Aboriginal_Australian": {
+      "principle": "Songlines - law encoded in landscape",
+      "stability_module": "ORAL_TRADITION_VS_WRITTEN_CODE",
+      "3D_focus": "Country as living legal text",
+      "4D_focus": "Dreaming as temporal framework"
+    }
+  },
+  "ARCTIC": {
+    "Inuit": {
+      "principle": "Inuit Qaujimajatuqangit - traditional knowledge",
+      "stability_module": "ECOLOGICAL_INTEGRATION_VS_SEPARATION",
+      "3D_focus": "Survival through environmental wisdom",
+      "4D_focus": "Ancestral survival knowledge"
+    },
+    "Sami": {
+      "principle": "Sámi customary law - reindeer herding rights",
+      "stability_module": "STEWARDSHIP_VS_OWNERSHIP",
+      "3D_focus": "Seasonal migration patterns",
+      "4D_focus": "Ancestral relationship to reindeer"
+    }
+  }
+}

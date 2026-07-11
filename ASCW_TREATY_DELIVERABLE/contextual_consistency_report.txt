@@ -1,0 +1,171 @@
+
+============================================================
+CONTEXTUAL CONSISTENCY REPORT: ENGLISH
+============================================================
+File: 00a_inaugural_address.md
+UCIs found: 10
+
+
+ASCW-001-HUMANITY-UNITY:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Emotional unity as foundation for peace
+    - Replace with cooperative phrasing per: Emotional unity as foundation for peace
+    - Replace with cooperative phrasing per: Emotional unity as foundation for peace
+    - Replace with partnership phrasing per: Emotional unity as foundation for peace
+    - Replace with partnership phrasing per: Emotional unity as foundation for peace
+    - Consider using target legal terminology: Human solidarity
+
+ASCW-002-INNER-PEACE-RIGHT:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Inner peace as prerequisite for external peace
+    - Replace with cooperative phrasing per: Inner peace as prerequisite for external peace
+    - Replace with cooperative phrasing per: Inner peace as prerequisite for external peace
+    - Replace with partnership phrasing per: Inner peace as prerequisite for external peace
+    - Replace with partnership phrasing per: Inner peace as prerequisite for external peace
+    - Consider using target legal terminology: Right to inner peace
+
+ASCW-003-ABUNDANCE-PROSPERITY:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Prosperity through mutual benefit, not extraction
+    - Replace with cooperative phrasing per: Prosperity through mutual benefit, not extraction
+    - Replace with cooperative phrasing per: Prosperity through mutual benefit, not extraction
+    - Replace with partnership phrasing per: Prosperity through mutual benefit, not extraction
+    - Replace with partnership phrasing per: Prosperity through mutual benefit, not extraction
+    - Consider using target legal terminology: Right to prosperity
+
+ASCW-004-CO-JURISDICTIONAL-SPACE:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Shared sovereignty without domination
+    - Replace with cooperative phrasing per: Shared sovereignty without domination
+    - Replace with cooperative phrasing per: Shared sovereignty without domination
+    - Replace with partnership phrasing per: Shared sovereignty without domination
+    - Replace with partnership phrasing per: Shared sovereignty without domination
+    - Consider using target legal terminology: Co-jurisdictional space
+
+ASCW-005-PATH-LEAST-RESISTANCE:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Cooperation more profitable than conflict
+    - Replace with cooperative phrasing per: Cooperation more profitable than conflict
+    - Replace with cooperative phrasing per: Cooperation more profitable than conflict
+    - Replace with partnership phrasing per: Cooperation more profitable than conflict
+    - Replace with partnership phrasing per: Cooperation more profitable than conflict
+    - Consider using target legal terminology: Path of least resistance
+
+ASCW-006-SOVEREIGNTY-ELEVATION:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Sovereignty through partnership
+    - Replace with cooperative phrasing per: Sovereignty through partnership
+    - Replace with cooperative phrasing per: Sovereignty through partnership
+    - Replace with partnership phrasing per: Sovereignty through partnership
+    - Replace with partnership phrasing per: Sovereignty through partnership
+    - Consider using target legal terminology: Sovereignty elevation
+
+ASCW-007-COMMERCE-FREE-FLOW:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Trade as bridge, not weapon
+    - Replace with cooperative phrasing per: Trade as bridge, not weapon
+    - Replace with cooperative phrasing per: Trade as bridge, not weapon
+    - Replace with partnership phrasing per: Trade as bridge, not weapon
+    - Replace with partnership phrasing per: Trade as bridge, not weapon
+    - Consider using target legal terminology: Free commerce
+
+ASCW-008-DISPUTE-EQUITY:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Justice for all, not victory for one
+    - Replace with cooperative phrasing per: Justice for all, not victory for one
+    - Replace with cooperative phrasing per: Justice for all, not victory for one
+    - Replace with partnership phrasing per: Justice for all, not victory for one
+    - Replace with partnership phrasing per: Justice for all, not victory for one
+    - Consider using target legal terminology: Equitable resolution
+
+ASCW-009-PEOPLE-PALACES:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Governance serves the governed
+    - Replace with cooperative phrasing per: Governance serves the governed
+    - Replace with cooperative phrasing per: Governance serves the governed
+    - Replace with partnership phrasing per: Governance serves the governed
+    - Replace with partnership phrasing per: Governance serves the governed
+    - Consider using target legal terminology: People's palaces
+
+ASCW-010-DIPLOMATIC-MIRACLE:
+  Status: ✗ ISSUES FOUND
+  Issues:
+    - Coercive indicator 'force' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'require' detected - should align with Symbiotic Mandate
+    - Coercive indicator 'mandate' detected - should align with Symbiotic Mandate
+    - Domination indicator 'dominate' detected - should align with partnership
+    - Domination indicator 'command' detected - should align with partnership
+  Recommendations:
+    - Replace with cooperative phrasing per: Peace as logical necessity
+    - Replace with cooperative phrasing per: Peace as logical necessity
+    - Replace with cooperative phrasing per: Peace as logical necessity
+    - Replace with partnership phrasing per: Peace as logical necessity
+    - Replace with partnership phrasing per: Peace as logical necessity
+    - Consider using target legal terminology: Diplomatic miracle
+
+============================================================
+SUMMARY: 50 issues, 60 recommendations
+============================================================

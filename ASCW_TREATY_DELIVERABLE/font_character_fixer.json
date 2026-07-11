@@ -1,0 +1,548 @@
+{
+  "PRINCIPLE": {
+    "definition": "Fix missing font characters (tofu/question boxes) across all language outputs",
+    "purpose": "Ensure that all native script characters render correctly with no missing glyphs",
+    "method": "Font compatibility checking and character rendering verification",
+    "scope": "All script families and language outputs"
+  },
+  "FONT_ISSUES": {
+    "TOFU_BOXES": {
+      "name": "Tofu Boxes",
+      "description": "Square boxes (□) displayed when font doesn't support a character",
+      "causes": [
+        "Font doesn't support the character",
+        "Font not installed on system",
+        "Character encoding issue",
+        "Font rendering engine limitation"
+      ],
+      "severity": "High",
+      "impact": "Characters unreadable, treaty content inaccessible"
+    },
+    "QUESTION_MARKS": {
+      "name": "Question Marks",
+      "description": "Question marks (?) displayed when character cannot be rendered",
+      "causes": [
+        "Character encoding mismatch",
+        "Font substitution failure",
+        "Unicode mapping error",
+        "System font limitation"
+      ],
+      "severity": "High",
+      "impact": "Characters unreadable, treaty content inaccessible"
+    },
+    "MISSING_DIACRITICS": {
+      "name": "Missing Diacritics",
+      "description": "Diacritical marks missing or incorrectly rendered",
+      "causes": [
+        "Font doesn't support diacritical marks",
+        "Font rendering issue",
+        "Character composition failure"
+      ],
+      "severity": "Medium",
+      "impact": "Text meaning altered, pronunciation incorrect"
+    },
+    "CHARACTER_SUBSTITUTION": {
+      "name": "Character Substitution",
+      "description": "Characters substituted with visually similar but incorrect ones",
+      "causes": [
+        "Font lacks specific character",
+        "Automatic font substitution",
+        "Character mapping error"
+      ],
+      "severity": "Medium",
+      "impact": "Text meaning altered, treaty content corrupted"
+    }
+  },
+  "SCRIPT_FONT_REQUIREMENTS": {
+    "latin_script": {
+      "languages": [
+        "English",
+        "French",
+        "Spanish",
+        "German",
+        "Italian",
+        "Portuguese",
+        "Dutch",
+        "Swedish",
+        "Norwegian",
+        "Danish",
+        "Finnish",
+        "Polish",
+        "Czech",
+        "Hungarian",
+        "Romanian",
+        "Albanian",
+        "Basque",
+        "Catalan",
+        "Irish",
+        "Welsh",
+        "Estonian",
+        "Latvian",
+        "Lithuanian",
+        "Slovak",
+        "Slovenian",
+        "Croatian",
+        "Serbian (Latin)",
+        "Indonesian",
+        "Malay",
+        "Tagalog",
+        "Vietnamese",
+        "Turkish",
+        "Swahili",
+        "Hausa",
+        "Yoruba",
+        "Igbo",
+        "Zulu",
+        "Afrikaans",
+        "Navajo",
+        "Māori",
+        "Quechua",
+        "Maya"
+      ],
+      "required_fonts": [
+        "Arial",
+        "Times New Roman",
+        "Calibri",
+        "DejaVu Sans"
+      ],
+      "special_requirements": [
+        "Full diacritic support",
+        "Extended Latin characters"
+      ],
+      "fallback_fonts": [
+        "Noto Sans",
+        "Liberation Sans"
+      ]
+    },
+    "cyrillic_script": {
+      "languages": [
+        "Russian",
+        "Ukrainian",
+        "Bulgarian",
+        "Serbian (Cyrillic)",
+        "Macedonian",
+        "Belarusian",
+        "Kazakh",
+        "Kyrgyz",
+        "Tajik",
+        "Mongolian",
+        "Old Church Slavonic"
+      ],
+      "required_fonts": [
+        "Arial",
+        "Times New Roman",
+        "Calibri",
+        "DejaVu Sans"
+      ],
+      "special_requirements": [
+        "Full Cyrillic character set",
+        "Historical character support"
+      ],
+      "fallback_fonts": [
+        "Noto Sans",
+        "Liberation Sans"
+      ]
+    },
+    "arabic_script": {
+      "languages": [
+        "Arabic",
+        "Persian",
+        "Urdu",
+        "Pashto",
+        "Kurdish (Arabic)",
+        "Uyghur",
+        "Hausa (Ajami)",
+        "Swahili (Ajami)",
+        "Malay (Jawi)"
+      ],
+      "required_fonts": [
+        "Arial",
+        "Times New Roman",
+        "Calibri",
+        "Noto Sans Arabic"
+      ],
+      "special_requirements": [
+        "Right-to-left rendering",
+        "Ligature support",
+        "Diacritic support"
+      ],
+      "fallback_fonts": [
+        "Noto Naskh Arabic",
+        "Scheherazade"
+      ]
+    },
+    "chinese_script": {
+      "languages": [
+        "Mandarin",
+        "Cantonese",
+        "Classical Chinese",
+        "Japanese (Kanji)",
+        "Korean (Hanja)"
+      ],
+      "required_fonts": [
+        "SimSun",
+        "Microsoft YaHei",
+        "Noto Sans CJK",
+        "Source Han Sans"
+      ],
+      "special_requirements": [
+        "Full CJK character set",
+        "Traditional/Simplified variants"
+      ],
+      "fallback_fonts": [
+        "Noto Sans CJK SC",
+        "Noto Sans CJK TC"
+      ]
+    },
+    "devanagari_script": {
+      "languages": [
+        "Hindi",
+        "Sanskrit",
+        "Nepali",
+        "Marathi"
+      ],
+      "required_fonts": [
+        "Noto Sans Devanagari",
+        "Mangal",
+        "Devanagari MT"
+      ],
+      "special_requirements": [
+        "Vowel sign support",
+        "Conjunct support",
+        "Diacritic support"
+      ],
+      "fallback_fonts": [
+        "Lohit Devanagari",
+        "Rachana"
+      ]
+    },
+    "hebrew_script": {
+      "languages": [
+        "Hebrew",
+        "Yiddish"
+      ],
+      "required_fonts": [
+        "Arial",
+        "Times New Roman",
+        "Noto Sans Hebrew",
+        "David"
+      ],
+      "special_requirements": [
+        "Right-to-left rendering",
+        "Niqqud support",
+        "Cantillation marks"
+      ],
+      "fallback_fonts": [
+        "Frank Ruhl Libre",
+        "Taamey Frank Clm"
+      ]
+    },
+    "greek_script": {
+      "languages": [
+        "Greek",
+        "Ancient Greek"
+      ],
+      "required_fonts": [
+        "Arial",
+        "Times New Roman",
+        "Noto Sans Greek",
+        "GFS Neohellenic"
+      ],
+      "special_requirements": [
+        "Ancient Greek support",
+        "Polytonic Greek support",
+        "Diacritic support"
+      ],
+      "fallback_fonts": [
+        "Cardo",
+        "SBL Greek"
+      ]
+    },
+    "armenian_script": {
+      "languages": [
+        "Armenian"
+      ],
+      "required_fonts": [
+        "Noto Sans Armenian",
+        "Arial Armenian",
+        "Sylfaen"
+      ],
+      "special_requirements": [
+        "Classical Armenian support",
+        "Eastern/Western variants"
+      ],
+      "fallback_fonts": [
+        "Noto Serif Armenian",
+        "ArmNet"
+      ]
+    },
+    "geez_script": {
+      "languages": [
+        "Amharic",
+        "Tigrinya",
+        "Ge'ez"
+      ],
+      "required_fonts": [
+        "Noto Sans Ethiopic",
+        "Abyssinica SIL",
+        "Nyala"
+      ],
+      "special_requirements": [
+        "Full Ethiopic character set",
+        "Geez script support"
+      ],
+      "fallback_fonts": [
+        "Ethiopic (WF)",
+        "Kefa"
+      ]
+    },
+    "bengali_script": {
+      "languages": [
+        "Bengali",
+        "Assamese"
+      ],
+      "required_fonts": [
+        "Noto Sans Bengali",
+        "Bangla",
+        "Vrinda"
+      ],
+      "special_requirements": [
+        "Conjunct support",
+        "Diacritic support",
+        "Assamese variants"
+      ],
+      "fallback_fonts": [
+        "Lohit Bengali",
+        "Mukti Narrow"
+      ]
+    },
+    "tamil_script": {
+      "languages": [
+        "Tamil"
+      ],
+      "required_fonts": [
+        "Noto Sans Tamil",
+        "Latha",
+        "Tamil MN"
+      ],
+      "special_requirements": [
+        "Conjunct support",
+        "Grantha character support",
+        "Diacritic support"
+      ],
+      "fallback_fonts": [
+        "Lohit Tamil",
+        "Nirmala UI"
+      ]
+    },
+    "telugu_script": {
+      "languages": [
+        "Telugu"
+      ],
+      "required_fonts": [
+        "Noto Sans Telugu",
+        "Gautami",
+        "Telugu MN"
+      ],
+      "special_requirements": [
+        "Conjunct support",
+        "Diacritic support"
+      ],
+      "fallback_fonts": [
+        "Lohit Telugu",
+        "Poornima"
+      ]
+    },
+    "thai_script": {
+      "languages": [
+        "Thai"
+      ],
+      "required_fonts": [
+        "Noto Sans Thai",
+        "Leelawadee",
+        "Sarabun"
+      ],
+      "special_requirements": [
+        "Complex script rendering",
+        "Diacritic support",
+        "Tone mark support"
+      ],
+      "fallback_fonts": [
+        "Thonburi",
+        "Angsana New"
+      ]
+    },
+    "burmese_script": {
+      "languages": [
+        "Burmese"
+      ],
+      "required_fonts": [
+        "Noto Sans Myanmar",
+        "Myanmar Text",
+        "Padauk"
+      ],
+      "special_requirements": [
+        "Complex script rendering",
+        "Conjunct support",
+        "Diacritic support"
+      ],
+      "fallback_fonts": [
+        "Myanmar MN",
+        "Zawgyi"
+      ]
+    },
+    "khmer_script": {
+      "languages": [
+        "Khmer"
+      ],
+      "required_fonts": [
+        "Noto Sans Khmer",
+        "Khmer OS",
+        "Contenta"
+      ],
+      "special_requirements": [
+        "Complex script rendering",
+        "Conjunct support",
+        "Diacritic support"
+      ],
+      "fallback_fonts": [
+        "Khmer MN",
+        "Leelawadee"
+      ]
+    },
+    "korean_script": {
+      "languages": [
+        "Korean (Hangul)"
+      ],
+      "required_fonts": [
+        "Noto Sans CJK KR",
+        "Malgun Gothic",
+        "Dotum"
+      ],
+      "special_requirements": [
+        "Hangul syllable support",
+        "Jamo support"
+      ],
+      "fallback_fonts": [
+        "Source Han Sans K",
+        "Gulim"
+      ]
+    },
+    "japanese_script": {
+      "languages": [
+        "Japanese (Hiragana/Katakana)"
+      ],
+      "required_fonts": [
+        "Noto Sans CJK JP",
+        "MS Gothic",
+        "Yu Gothic"
+      ],
+      "special_requirements": [
+        "Hiragana/Katakana support",
+        "Kanji support",
+        "Full-width characters"
+      ],
+      "fallback_fonts": [
+        "Source Han Sans J",
+        "Meiryo"
+      ]
+    },
+    "sinhala_script": {
+      "languages": [
+        "Sinhala"
+      ],
+      "required_fonts": [
+        "Noto Sans Sinhala",
+        "Iskoola Pota",
+        "Dinamina"
+      ],
+      "special_requirements": [
+        "Complex script rendering",
+        "Conjunct support",
+        "Diacritic support"
+      ],
+      "fallback_fonts": [
+        "Lohit Sinhala",
+        "Sinhala MN"
+      ]
+    }
+  },
+  "FIX_PROTOCOLS": {
+    "FONT_DETECTION": {
+      "name": "Font Detection Protocol",
+      "procedure": [
+        "Detect installed fonts on system",
+        "Verify required fonts for each script",
+        "Identify missing fonts",
+        "Check font character coverage"
+      ],
+      "pass_criteria": "All required fonts are installed and have full character coverage"
+    },
+    "CHARACTER_VERIFICATION": {
+      "name": "Character Verification Protocol",
+      "procedure": [
+        "Extract all characters from language output",
+        "Verify each character is supported by font",
+        "Identify unsupported characters",
+        "Check for rendering issues"
+      ],
+      "pass_criteria": "All characters are supported and render correctly"
+    },
+    "FONT_SUBSTITUTION": {
+      "name": "Font Substitution Protocol",
+      "procedure": [
+        "Identify missing required fonts",
+        "Select appropriate fallback fonts",
+        "Configure font substitution rules",
+        "Test font substitution"
+      ],
+      "pass_criteria": "Appropriate fallback fonts are configured and working"
+    },
+    "ENCODING_FIX": {
+      "name": "Encoding Fix Protocol",
+      "procedure": [
+        "Verify document encoding (UTF-8)",
+        "Check for encoding mismatches",
+        "Fix encoding issues",
+        "Verify character preservation"
+      ],
+      "pass_criteria": "Document uses correct UTF-8 encoding with no character loss"
+    }
+  },
+  "EMBEDDED_FONTS": {
+    "strategy": "Embed required fonts in document",
+    "benefits": [
+      "Guaranteed font availability",
+      "Consistent rendering across systems",
+      "No dependency on system fonts"
+    ],
+    "considerations": [
+      "Increased file size",
+      "Font licensing requirements",
+      "PDF optimization needed"
+    ],
+    "recommended_fonts": [
+      "Noto Sans (covers Latin, Cyrillic, Greek, Arabic, Hebrew, Armenian, Georgian, Ethiopic)",
+      "Noto Sans CJK (covers Chinese, Japanese, Korean)",
+      "Noto Sans Indic (covers Devanagari, Bengali, Tamil, Telugu, etc.)",
+      "Noto Sans Thai (covers Thai)",
+      "Noto Sans Myanmar (covers Burmese)",
+      "Noto Sans Khmer (covers Khmer)"
+    ]
+  },
+  "FIX_REPORT": {
+    "summary": {
+      "total_fonts_checked": "Count of fonts checked",
+      "fonts_missing": "Count of fonts missing",
+      "fonts_fixed": "Count of fonts fixed",
+      "characters_verified": "Count of characters verified",
+      "rendering_issues": "Count of rendering issues fixed"
+    },
+    "details": {
+      "font_by_font": "Results for each font",
+      "script_by_script": "Results for each script",
+      "rendering_issues": "Detailed rendering issue report",
+      "recommendations": "Recommendations for fixing remaining issues"
+    }
+  }
+}

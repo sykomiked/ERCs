@@ -1,0 +1,296 @@
+{
+  "PRINCIPLE": {
+    "definition": "Ensure Native Script Mandate compliance across all language generations",
+    "purpose": "Verify that all language outputs use only their native script with no Latin/English substitutions",
+    "method": "Automated script validation and compliance checking",
+    "mandate": "Output ONLY in target language's native script - no Latin/English substitutions"
+  },
+  "SCRIPT_MANDATE": {
+    "principle": "Output ONLY in target language's native script",
+    "forbidden": "No Latin/English substitutions in native script output",
+    "exceptions": "Only for languages that historically use Latin script",
+    "validation": "Verify native script compliance before final output"
+  },
+  "SCRIPT_FAMILIES": {
+    "latin_script": {
+      "languages": [
+        "English",
+        "French",
+        "Spanish",
+        "German",
+        "Italian",
+        "Portuguese",
+        "Dutch",
+        "Swedish",
+        "Norwegian",
+        "Danish",
+        "Finnish",
+        "Polish",
+        "Czech",
+        "Hungarian",
+        "Romanian",
+        "Albanian",
+        "Basque",
+        "Catalan",
+        "Irish",
+        "Welsh",
+        "Estonian",
+        "Latvian",
+        "Lithuanian",
+        "Slovak",
+        "Slovenian",
+        "Croatian",
+        "Serbian (Latin)",
+        "Indonesian",
+        "Malay",
+        "Tagalog",
+        "Vietnamese",
+        "Turkish",
+        "Swahili",
+        "Hausa",
+        "Yoruba",
+        "Igbo",
+        "Zulu",
+        "Afrikaans",
+        "Navajo",
+        "Māori",
+        "Quechua",
+        "Maya"
+      ],
+      "allowed_characters": "Latin alphabet (A-Z, a-z, diacritics)",
+      "forbidden": "No non-Latin characters in Latin script languages"
+    },
+    "cyrillic_script": {
+      "languages": [
+        "Russian",
+        "Ukrainian",
+        "Bulgarian",
+        "Serbian (Cyrillic)",
+        "Macedonian",
+        "Belarusian",
+        "Kazakh",
+        "Kyrgyz",
+        "Tajik",
+        "Mongolian",
+        "Old Church Slavonic"
+      ],
+      "allowed_characters": "Cyrillic alphabet (А-Я, а-я)",
+      "forbidden": "No Latin characters in Cyrillic script languages"
+    },
+    "arabic_script": {
+      "languages": [
+        "Arabic",
+        "Persian",
+        "Urdu",
+        "Pashto",
+        "Kurdish (Arabic)",
+        "Uyghur",
+        "Hausa (Ajami)",
+        "Swahili (Ajami)",
+        "Malay (Jawi)"
+      ],
+      "allowed_characters": "Arabic alphabet (ا-ي)",
+      "forbidden": "No Latin characters in Arabic script languages"
+    },
+    "chinese_script": {
+      "languages": [
+        "Mandarin",
+        "Cantonese",
+        "Classical Chinese",
+        "Japanese (Kanji)",
+        "Korean (Hanja)"
+      ],
+      "allowed_characters": "Chinese characters (漢字)",
+      "forbidden": "No Latin characters in Chinese script languages"
+    },
+    "devanagari_script": {
+      "languages": [
+        "Hindi",
+        "Sanskrit",
+        "Nepali",
+        "Marathi"
+      ],
+      "allowed_characters": "Devanagari alphabet (अ-ह)",
+      "forbidden": "No Latin characters in Devanagari script languages"
+    },
+    "hebrew_script": {
+      "languages": [
+        "Hebrew",
+        "Yiddish"
+      ],
+      "allowed_characters": "Hebrew alphabet (א-ת)",
+      "forbidden": "No Latin characters in Hebrew script languages"
+    },
+    "greek_script": {
+      "languages": [
+        "Greek",
+        "Ancient Greek"
+      ],
+      "allowed_characters": "Greek alphabet (Α-Ω, α-ω)",
+      "forbidden": "No Latin characters in Greek script languages"
+    },
+    "armenian_script": {
+      "languages": [
+        "Armenian"
+      ],
+      "allowed_characters": "Armenian alphabet (Ա-Ֆ, ա-ֆ)",
+      "forbidden": "No Latin characters in Armenian script languages"
+    },
+    "geez_script": {
+      "languages": [
+        "Amharic",
+        "Tigrinya",
+        "Ge'ez"
+      ],
+      "allowed_characters": "Ge'ez alphabet (ሀ-ፐ)",
+      "forbidden": "No Latin characters in Ge'ez script languages"
+    },
+    "bengali_script": {
+      "languages": [
+        "Bengali",
+        "Assamese"
+      ],
+      "allowed_characters": "Bengali alphabet (অ-য)",
+      "forbidden": "No Latin characters in Bengali script languages"
+    },
+    "tamil_script": {
+      "languages": [
+        "Tamil"
+      ],
+      "allowed_characters": "Tamil alphabet (அ-ஹ)",
+      "forbidden": "No Latin characters in Tamil script languages"
+    },
+    "telugu_script": {
+      "languages": [
+        "Telugu"
+      ],
+      "allowed_characters": "Telugu alphabet (అ-హ)",
+      "forbidden": "No Latin characters in Telugu script languages"
+    },
+    "thai_script": {
+      "languages": [
+        "Thai"
+      ],
+      "allowed_characters": "Thai alphabet (ก-ฮ)",
+      "forbidden": "No Latin characters in Thai script languages"
+    },
+    "burmese_script": {
+      "languages": [
+        "Burmese"
+      ],
+      "allowed_characters": "Burmese alphabet (က-အ)",
+      "forbidden": "No Latin characters in Burmese script languages"
+    },
+    "khmer_script": {
+      "languages": [
+        "Khmer"
+      ],
+      "allowed_characters": "Khmer alphabet (ក-្)",
+      "forbidden": "No Latin characters in Khmer script languages"
+    },
+    "korean_script": {
+      "languages": [
+        "Korean (Hangul)"
+      ],
+      "allowed_characters": "Hangul alphabet (가-힣)",
+      "forbidden": "No Latin characters in Hangul script languages"
+    },
+    "japanese_script": {
+      "languages": [
+        "Japanese (Hiragana/Katakana)"
+      ],
+      "allowed_characters": "Hiragana (あ-ん), Katakana (ア-ン)",
+      "forbidden": "No Latin characters in Japanese script languages"
+    },
+    "sinhala_script": {
+      "languages": [
+        "Sinhala"
+      ],
+      "allowed_characters": "Sinhala alphabet (අ-ෆ)",
+      "forbidden": "No Latin characters in Sinhala script languages"
+    }
+  },
+  "COMPLIANCE_CHECKS": {
+    "SCRIPT_VALIDATION": {
+      "name": "Script Validation Check",
+      "procedure": [
+        "Extract script usage from language generation",
+        "Compare to expected script for language",
+        "Verify no forbidden characters",
+        "Check for script compliance"
+      ],
+      "pass_criteria": "Script matches expected script with no forbidden characters"
+    },
+    "LATIN_SUBSTITUTION_CHECK": {
+      "name": "Latin Substitution Check",
+      "procedure": [
+        "Scan for Latin characters in non-Latin script languages",
+        "Identify any Latin/English substitutions",
+        "Verify substitutions are not present",
+        "Check for compliance with mandate"
+      ],
+      "pass_criteria": "No Latin/English substitutions in non-Latin script languages"
+    },
+    "FONT_COMPATIBILITY_CHECK": {
+      "name": "Font Compatibility Check",
+      "procedure": [
+        "Verify font support for script",
+        "Check for missing characters (tofu)",
+        "Verify rendering compatibility",
+        "Check for font issues"
+      ],
+      "pass_criteria": "All characters render correctly with no missing glyphs"
+    },
+    "SCRIPT_INTEGRITY_CHECK": {
+      "name": "Script Integrity Check",
+      "procedure": [
+        "Verify script integrity across document",
+        "Check for script mixing violations",
+        "Verify consistent script usage",
+        "Check for script corruption"
+      ],
+      "pass_criteria": "Script is used consistently without corruption"
+    }
+  },
+  "VIOLATION_TYPES": {
+    "latin_substitution": {
+      "severity": "Critical",
+      "description": "Latin characters used in non-Latin script language",
+      "action": "Regenerate with correct native script",
+      "timeline": "Immediate"
+    },
+    "script_mixing": {
+      "severity": "High",
+      "description": "Multiple scripts used in single language output",
+      "action": "Separate scripts or use primary script only",
+      "timeline": "Within 24 hours"
+    },
+    "missing_glyphs": {
+      "severity": "Medium",
+      "description": "Font does not support required characters",
+      "action": "Use appropriate font with full script support",
+      "timeline": "Within 48 hours"
+    },
+    "script_corruption": {
+      "severity": "High",
+      "description": "Script characters corrupted or incorrectly rendered",
+      "action": "Regenerate with correct script encoding",
+      "timeline": "Within 24 hours"
+    }
+  },
+  "COMPLIANCE_REPORT": {
+    "summary": {
+      "total_languages_checked": "Count of languages checked",
+      "languages_compliant": "Count of languages compliant",
+      "languages_violating": "Count of languages violating mandate",
+      "compliance_rate": "Percentage of languages compliant"
+    },
+    "violations": {
+      "latin_substitutions": "Count of Latin substitution violations",
+      "script_mixing": "Count of script mixing violations",
+      "missing_glyphs": "Count of missing glyph violations",
+      "script_corruption": "Count of script corruption violations"
+    },
+    "recommendations": "List of recommendations for fixing violations"
+  }
+}

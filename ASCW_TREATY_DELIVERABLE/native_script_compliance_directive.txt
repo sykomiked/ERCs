@@ -1,0 +1,85 @@
+
+# NATIVE SCRIPT COMPLIANCE CHECKER
+
+## Principle
+
+**Definition:** Ensure Native Script Mandate compliance across all language generations  
+**Purpose:** Verify that all language outputs use only their native script with no Latin/English substitutions  
+**Method:** Automated script validation and compliance checking  
+**Mandate:** Output ONLY in target language's native script - no Latin/English substitutions
+
+## Script Mandate
+
+**Principle:** Output ONLY in target language's native script  
+**Forbidden:** No Latin/English substitutions in native script output  
+**Exceptions:** Only for languages that historically use Latin script  
+**Validation:** Verify native script compliance before final output
+
+## Script Families
+
+**Latin Script:** English, French, Spanish, German, Italian, Portuguese, Dutch, Swedish, Norwegian, Danish, Finnish, Polish, Czech, Hungarian, Romanian, Albanian, Basque, Catalan, Irish, Welsh, Estonian, Latvian, Lithuanian, Slovak, Slovenian, Croatian, Serbian (Latin), Indonesian, Malay, Tagalog, Vietnamese, Turkish, Swahili, Hausa, Yoruba, Igbo, Zulu, Afrikaans, Navajo, Māori, Quechua, Maya
+
+**Cyrillic Script:** Russian, Ukrainian, Bulgarian, Serbian (Cyrillic), Macedonian, Belarusian, Kazakh, Kyrgyz, Tajik, Mongolian, Old Church Slavonic
+
+**Arabic Script:** Arabic, Persian, Urdu, Pashto, Kurdish (Arabic), Uyghur, Hausa (Ajami), Swahili (Ajami), Malay (Jawi)
+
+**Chinese Script:** Mandarin, Cantonese, Classical Chinese, Japanese (Kanji), Korean (Hanja)
+
+**Devanagari Script:** Hindi, Sanskrit, Nepali, Marathi
+
+**Hebrew Script:** Hebrew, Yiddish
+
+**Greek Script:** Greek, Ancient Greek
+
+**Armenian Script:** Armenian
+
+**Ge'ez Script:** Amharic, Tigrinya, Ge'ez
+
+**Bengali Script:** Bengali, Assamese
+
+**Tamil Script:** Tamil
+
+**Telugu Script:** Telugu
+
+**Thai Script:** Thai
+
+**Burmese Script:** Burmese
+
+**Khmer Script:** Khmer
+
+**Korean Script:** Korean (Hangul)
+
+**Japanese Script:** Japanese (Hiragana/Katakana)
+
+**Sinhala Script:** Sinhala
+
+## Compliance Checks
+
+### Script Validation Check
+**Procedure:** Extract script usage, compare to expected script, verify no forbidden characters, check compliance  
+**Pass Criteria:** Script matches expected script with no forbidden characters
+
+### Latin Substitution Check
+**Procedure:** Scan for Latin characters in non-Latin script languages, identify substitutions, verify compliance  
+**Pass Criteria:** No Latin/English substitutions in non-Latin script languages
+
+### Font Compatibility Check
+**Procedure:** Verify font support, check for missing characters (tofu), verify rendering, check font issues  
+**Pass Criteria:** All characters render correctly with no missing glyphs
+
+### Script Integrity Check
+**Procedure:** Verify script integrity, check for script mixing, verify consistent usage, check corruption  
+**Pass Criteria:** Script is used consistently without corruption
+
+## Violation Types
+
+**Latin Substitution:** Critical - Regenerate with correct native script (Immediate)  
+**Script Mixing:** High - Separate scripts or use primary script only (Within 24 hours)  
+**Missing Glyphs:** Medium - Use appropriate font with full script support (Within 48 hours)  
+**Script Corruption:** High - Regenerate with correct script encoding (Within 24 hours)
+
+## Compliance Report
+
+**Summary:** Total languages checked, compliant, violating, compliance rate  
+**Violations:** Latin substitutions, script mixing, missing glyphs, script corruption  
+**Recommendations:** List of recommendations for fixing violations

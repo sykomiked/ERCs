@@ -1,0 +1,86 @@
+
+# FONT CHARACTER FIXER
+
+## Principle
+
+**Definition:** Fix missing font characters (tofu/question boxes) across all language outputs  
+**Purpose:** Ensure that all native script characters render correctly with no missing glyphs  
+**Method:** Font compatibility checking and character rendering verification  
+**Scope:** All script families and language outputs
+
+## Font Issues
+
+### Tofu Boxes
+**Description:** Square boxes (□) displayed when font doesn't support a character  
+**Causes:** Font doesn't support character, font not installed, encoding issue, rendering limitation  
+**Severity:** High  
+**Impact:** Characters unreadable, treaty content inaccessible
+
+### Question Marks
+**Description:** Question marks (?) displayed when character cannot be rendered  
+**Causes:** Encoding mismatch, font substitution failure, Unicode mapping error, system limitation  
+**Severity:** High  
+**Impact:** Characters unreadable, treaty content inaccessible
+
+### Missing Diacritics
+**Description:** Diacritical marks missing or incorrectly rendered  
+**Causes:** Font doesn't support diacritics, rendering issue, composition failure  
+**Severity:** Medium  
+**Impact:** Text meaning altered, pronunciation incorrect
+
+### Character Substitution
+**Description:** Characters substituted with visually similar but incorrect ones  
+**Causes:** Font lacks character, automatic substitution, mapping error  
+**Severity:** Medium  
+**Impact:** Text meaning altered, treaty content corrupted
+
+## Script Font Requirements
+
+**Latin Script:** Arial, Times New Roman, Calibri, DejaVu Sans  
+**Cyrillic Script:** Arial, Times New Roman, Calibri, DejaVu Sans  
+**Arabic Script:** Arial, Times New Roman, Calibri, Noto Sans Arabic  
+**Chinese Script:** SimSun, Microsoft YaHei, Noto Sans CJK, Source Han Sans  
+**Devanagari Script:** Noto Sans Devanagari, Mangal, Devanagari MT  
+**Hebrew Script:** Arial, Times New Roman, Noto Sans Hebrew, David  
+**Greek Script:** Arial, Times New Roman, Noto Sans Greek, GFS Neohellenic  
+**Armenian Script:** Noto Sans Armenian, Arial Armenian, Sylfaen  
+**Ge'ez Script:** Noto Sans Ethiopic, Abyssinica SIL, Nyala  
+**Bengali Script:** Noto Sans Bengali, Bangla, Vrinda  
+**Tamil Script:** Noto Sans Tamil, Latha, Tamil MN  
+**Telugu Script:** Noto Sans Telugu, Gautami, Telugu MN  
+**Thai Script:** Noto Sans Thai, Leelawadee, Sarabun  
+**Burmese Script:** Noto Sans Myanmar, Myanmar Text, Padauk  
+**Khmer Script:** Noto Sans Khmer, Khmer OS, Contenta  
+**Korean Script:** Noto Sans CJK KR, Malgun Gothic, Dotum  
+**Japanese Script:** Noto Sans CJK JP, MS Gothic, Yu Gothic  
+**Sinhala Script:** Noto Sans Sinhala, Iskoola Pota, Dinamina
+
+## Fix Protocols
+
+### Font Detection Protocol
+**Procedure:** Detect installed fonts, verify required fonts, identify missing fonts, check coverage  
+**Pass Criteria:** All required fonts are installed and have full character coverage
+
+### Character Verification Protocol
+**Procedure:** Extract characters, verify font support, identify unsupported characters, check rendering  
+**Pass Criteria:** All characters are supported and render correctly
+
+### Font Substitution Protocol
+**Procedure:** Identify missing fonts, select fallback fonts, configure substitution, test substitution  
+**Pass Criteria:** Appropriate fallback fonts are configured and working
+
+### Encoding Fix Protocol
+**Procedure:** Verify UTF-8 encoding, check mismatches, fix encoding, verify preservation  
+**Pass Criteria:** Document uses correct UTF-8 encoding with no character loss
+
+## Embedded Fonts
+
+**Strategy:** Embed required fonts in document  
+**Benefits:** Guaranteed availability, consistent rendering, no system dependency  
+**Considerations:** Increased file size, licensing requirements, PDF optimization needed  
+**Recommended Fonts:** Noto Sans family (covers all major scripts)
+
+## Fix Report
+
+**Summary:** Total fonts checked, missing, fixed, characters verified, rendering issues  
+**Details:** Font-by-font results, script-by-script results, rendering issues, recommendations

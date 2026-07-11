@@ -1,0 +1,38 @@
+{
+  "PRINCIPLE": {
+    "definition": "Three interconnected domains: Spirit/Faith/Soul (Religious), Governance (Crown), Economic (Value)",
+    "architecture": "Moving from single-core to multi-core distributed architecture",
+    "load_balance": "Each pillar has its own 'thread' of execution, individual acts as Root User balancing load"
+  },
+  "SELF_CORRECTING_FEEDBACK_LOOP": {
+    "ministry_parasitic_action": {
+      "trigger": "Ministry (Governance) acts parasitically",
+      "response": "Individual/Economic Pillar 're-allocates value' elsewhere",
+      "mechanism": "Treaty makes value-flow frictionless across Space Between Spaces",
+      "result": "Parasitic actions become economically non-viable"
+    },
+    "crown_reality_check": {
+      "trigger": "Crown (Sovereignty) loses touch with reality",
+      "response": "Individual/Economic Pillar creates 'Reality-Check'",
+      "mechanism": "Individual grounded in physical needs and tangible values",
+      "result": "Crown pulled back to Natural Law alignment"
+    }
+  },
+  "TRIPLE_NODE_ACTOR": {
+    "definition": "Every individual participant is a 'Triple-Node' actor",
+    "crown_capacity": "Holds Sovereignty (Crown) - ancestral line, moral compass",
+    "ministry_capacity": "Engages in Governance (Ministry) - trades, builds, accesses resources",
+    "economic_capacity": "Creates/Exchanges Value (Economic) - defines worth, allocates resources",
+    "integration": "Individual is the node that connects all three pillars"
+  },
+  "SEPARATION_MANDATE": {
+    "principle": "Any law or treaty clause that attempts to merge these pillars is 'Structurally Invalid'",
+    "purpose": "Maintain pillars as separate, distinct arms to prevent systemic corruption",
+    "protection": "Separation makes system 'Un-Bullyable' - no single pillar can dominate others"
+  },
+  "FREEDOM_AS_TECHNICAL_REQUIREMENT": {
+    "principle": "Freedom is codified as technical requirement of the operating system",
+    "mechanism": "Bully tries to seize Economic/Value node → Crown node automatically revokes 'Signing Key'",
+    "result": "System is mathematically immune to tyranny"
+  }
+}
