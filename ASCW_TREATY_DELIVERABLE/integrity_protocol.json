@@ -1,0 +1,24 @@
+{
+  "VALIDATION_SIGNATURE": {
+    "principle": "No 'Ministry' operational order is valid unless it carries a 'Crown' validation signature",
+    "mechanism": "All Ministry operations must be cryptographically signed by Crown validation",
+    "nullification": "If an operation (Ministry) contradicts the 'Crown' axioms (Natural Law/Ancestral Healing), the Kernel-Logic must automatically trigger a 'Systemic Nullification' of that clause"
+  },
+  "SEPARATION_OF_CONCERNS": {
+    "principle": "Crown Pillar maintains pure logical space; Ministry Pillar handles execution",
+    "boundary": "Crown cannot directly execute physical operations; Ministry cannot define logical axioms",
+    "communication": "Communication occurs only through validation signatures and authorization tokens"
+  },
+  "INDIVIDUAL_DUAL_NODE": {
+    "principle": "Humans are dual-node participants in both Crown and Ministry capacities",
+    "crown_capacity": "Full autonomy in Sovereign capacity - holds ancestral line, indigenous wisdom, connection to Space Between Spaces, moral compass",
+    "ministry_capacity": "Full operational agency in Ministry capacity - trades, builds, accesses resources, adheres to physical protocols",
+    "integration": "Individuals are the nodes that connect the two pillars"
+  },
+  "FAIL_SAFE_MECHANISM": {
+    "principle": "Separation prevents total system collapse if one pillar fails",
+    "ministry_failure": "If Ministry fails, Crown remains - logic is intact for reconstruction",
+    "crown_failure": "If Crown needs to re-root system, Ministry acts as stable environment for transition",
+    "corruption_prevention": "Individuals can 'pull the plug' on Ministry from Crown-side identity by refusing to authenticate predatory actions"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "RESOURCE_ALLOCATION": {
+    "input": "Crown-validated resource request",
+    "process": "Execute physical distribution",
+    "output": "Resource delivery confirmation"
+  },
+  "TRADE_EXECUTION": {
+    "input": "Crown-validated trade agreement",
+    "process": "Execute commercial transaction",
+    "output": "Trade completion record"
+  },
+  "INFRASTRUCTURE_MAINTENANCE": {
+    "input": "Crown-validated maintenance schedule",
+    "process": "Execute physical maintenance",
+    "output": "Infrastructure status report"
+  },
+  "ADMINISTRATIVE_PROCESSING": {
+    "input": "Crown-validated administrative request",
+    "process": "Process paperwork and documentation",
+    "output": "Administrative completion record"
+  }
+}

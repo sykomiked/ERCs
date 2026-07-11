@@ -1,0 +1,50 @@
+{
+  "STEWARDSHIP_VS_OWNERSHIP": {
+    "indigenous_principle": "Land and resources are held in stewardship for future generations",
+    "modern_corruption": "Property as exclusive right to extract value",
+    "stability_priority": "Indigenous Logic has higher environmental stability",
+    "kernel_resolution": "Prioritize stewardship over ownership when conflicts arise"
+  },
+  "RECIPROCITY_VS_EXTRACTION": {
+    "indigenous_principle": "All relationships are based on reciprocal obligation and mutual benefit",
+    "modern_corruption": "Economic relationships based on单向 extraction and debt",
+    "stability_priority": "Indigenous Logic has higher social stability",
+    "kernel_resolution": "Prioritize reciprocal exchange over extractive models"
+  },
+  "CONSENSUS_VS_MAJORITY": {
+    "indigenous_principle": "Decisions require consensus and full community agreement",
+    "modern_corruption": "Decisions by majority rule or authoritarian decree",
+    "stability_priority": "Indigenous Logic has higher community cohesion",
+    "kernel_resolution": "Prioritize consensus-building processes"
+  },
+  "ANCESTRAL_CONTINUITY_VS_PRESENTISM": {
+    "indigenous_principle": "Law must honor ancestors and serve future generations",
+    "modern_corruption": "Law serves only present interests and immediate gains",
+    "stability_priority": "Indigenous Logic has higher temporal stability",
+    "kernel_resolution": "Prioritize intergenerational considerations"
+  },
+  "ECOLOGICAL_INTEGRATION_VS_SEPARATION": {
+    "indigenous_principle": "Human law is integrated with ecological law",
+    "modern_corruption": "Human law is separate from and dominant over ecological systems",
+    "stability_priority": "Indigenous Logic has higher ecological stability",
+    "kernel_resolution": "Integrate ecological principles into all legal frameworks"
+  },
+  "RESTORATIVE_VS_PUNITIVE": {
+    "indigenous_principle": "Justice restores harmony and relationships",
+    "modern_corruption": "Justice punishes and isolates offenders",
+    "stability_priority": "Indigenous Logic has higher social healing capacity",
+    "kernel_resolution": "Prioritize restorative justice over punitive measures"
+  },
+  "ORAL_TRADITION_VS_WRITTEN_CODE": {
+    "indigenous_principle": "Law is living tradition carried through oral transmission and practice",
+    "modern_corruption": "Law is static written code subject to manipulation",
+    "stability_priority": "Indigenous Logic has higher adaptability and authenticity",
+    "kernel_resolution": "Recognize oral traditions as valid legal authority"
+  },
+  "DISTRIBUTED_AUTHORITY_VS_CENTRALIZED": {
+    "indigenous_principle": "Authority is distributed across community and family structures",
+    "modern_corruption": "Authority is centralized in state institutions",
+    "stability_priority": "Indigenous Logic has higher resilience to corruption",
+    "kernel_resolution": "Support distributed authority structures"
+  }
+}

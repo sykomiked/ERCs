@@ -1,0 +1,26 @@
+{
+  "ROMAN_CIVIL_VS_COMMON_LAW": {
+    "void": "Roman Civil Law emphasizes codified rules; Common Law emphasizes precedent",
+    "bridge": "Both derive from Natural Law principle of consistent application of equilibrium",
+    "kernel_resolution": "EQUILIBRIUM_APPLICATION - Both systems seek consistent application; the kernel is the principle of equilibrium maintenance",
+    "reconciliation_command": "UNIFY_THROUGH_EQUILIBRIUM_PRINCIPLE"
+  },
+  "ISLAMIC_VS_SECULAR": {
+    "void": "Islamic Law derives from divine revelation; Secular Law derives from human reason",
+    "bridge": "Both derive from Natural Law principle of justice as restoration of equilibrium",
+    "kernel_resolution": "DIVINE_RATIONAL_ALIGNMENT - Both systems seek justice; the kernel is the principle of equilibrium restoration",
+    "reconciliation_command": "ALIGN_THROUGH_JUSTICE_PRINCIPLE"
+  },
+  "VEDIC_VS_WESTERN": {
+    "void": "Vedic Law emphasizes dharma (cosmic duty); Western Law emphasizes rights",
+    "bridge": "Both derive from Natural Law principle of self-determination in alignment with natural order",
+    "kernel_resolution": "DUTY_RIGHTS_INTEGRATION - Duty and rights are two aspects of the same equilibrium principle",
+    "reconciliation_command": "INTEGRATE_DUTY_AND_RIGHTS"
+  },
+  "CUSTOMARY_VS_CODED": {
+    "void": "Customary Law emphasizes tradition; Coded Law emphasizes written rules",
+    "bridge": "Both derive from Natural Law principle of wisdom accumulated through equilibrium maintenance",
+    "kernel_resolution": "TRADITION_CODE_SYNTHESIS - Tradition and code are different expressions of accumulated wisdom",
+    "reconciliation_command": "SYNTHESIZE_WISDOM_EXPRESSIONS"
+  }
+}

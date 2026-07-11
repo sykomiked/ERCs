@@ -1,0 +1,155 @@
+{
+  "SYSTEM_OVERVIEW": {
+    "name": "ASCW Kernel of Law",
+    "type": "Sovereign Operating System",
+    "purpose": "Universal Interface for Legal Harmonization",
+    "architecture": "Dual-Kernel with Omni-Tautological Validation"
+  },
+  "CORE_COMPONENTS": {
+    "NATURAL_LAW_KERNEL": {
+      "file": "natural_law_kernel.json",
+      "function": "Axiomatic principles - Justice, Sovereignty, Peace, Prosperity, Cooperation, Equity, Governance, Diplomacy",
+      "status": "Foundational layer"
+    },
+    "NEGATIVE_SPACE_PROTOCOL": {
+      "file": "negative_space_protocol.json",
+      "function": "Bridges voids between legal traditions (Roman/Civil vs Common Law vs Islamic vs Customary)",
+      "status": "Interoperability layer"
+    },
+    "TRILATERAL_SOURCE_CODE": {
+      "file": "kernel_enhanced_uci.json",
+      "function": "Latin, Aramaic, Sanskrit as immutable verification layer",
+      "status": "Verification layer"
+    },
+    "TEMPORAL_RECONCILIATION": {
+      "file": "kernel_enhanced_uci.json",
+      "function": "Commands of Reconciliation that heal ancestral fractures",
+      "status": "Healing layer"
+    },
+    "ARISTOTELIAN_LOGIC_COMPILER": {
+      "file": "aristotelian_first_principles.json",
+      "function": "First Principles Filter - Non-Contradiction, Teleology, Definition as Identity",
+      "status": "Logic processing layer"
+    },
+    "INDIGENOUS_SOURCE_CODE": {
+      "file": "indigenous_stability_modules.json",
+      "function": "Foundational Stability Modules - Stewardship, Reciprocity, Consensus, Ancestral Continuity",
+      "status": "Stability layer"
+    },
+    "DUAL_KERNEL_ARCHITECTURE": {
+      "file": "dual_kernel_architecture.json",
+      "function": "Crown Pillar (Kernel Space) + Ministry Pillar (User Space)",
+      "status": "Governance architecture layer"
+    },
+    "OMNI_TAUTOLOGICAL_TRAP": {
+      "file": "omni_tautological_trap.json",
+      "function": "Self-validating treaty logic - acceptance confirms legitimacy, denial invalidates own foundations",
+      "status": "Validation layer"
+    }
+  },
+  "SYSTEM_FLOW": {
+    "STEP_1_INPUT": {
+      "action": "Legal clause or concept enters system",
+      "layer": "Input Interface"
+    },
+    "STEP_2_ARISTOTELIAN_FILTER": {
+      "action": "Process through Aristotelian First Principles",
+      "check": "Non-Contradiction, Teleological Justification, Definition as Identity",
+      "output": "Validated or flagged as bullying logic"
+    },
+    "STEP_3_KERNEL_RESOLUTION": {
+      "action": "Resolve to Natural Law axiom",
+      "process": "Map to core principle (Justice, Sovereignty, etc.)",
+      "output": "Kernel Command (e.g., ENABLE_COLLECTIVE_EQUILIBRIUM)"
+    },
+    "STEP_4_TRILATERAL_VERIFICATION": {
+      "action": "Verify against Latin, Aramaic, Sanskrit roots",
+      "check": "Conceptual alignment with all three ancient roots",
+      "output": "Verification confirmation"
+    },
+    "STEP_5_INDIGENOUS_PRIORITY": {
+      "action": "Check against Indigenous Stability Modules",
+      "priority": "Indigenous principles override modern when conflicts exist",
+      "output": "Stability-validated concept"
+    },
+    "STEP_6_NEGATIVE_SPACE_BRIDGING": {
+      "action": "Bridge void between legal traditions",
+      "process": "Apply bridge logic to resolve differences",
+      "output": "Bridged concept"
+    },
+    "STEP_7_TEMPORAL_RECONCILIATION": {
+      "action": "Apply Fourth-Dimensional healing",
+      "process": "Command of Reconciliation for ancestral fractures",
+      "output": "Healed concept with temporal reset"
+    },
+    "STEP_8_DUAL_KERNEL_ASSIGNMENT": {
+      "action": "Assign to Crown or Ministry pillar",
+      "check": "Axiomatic/logical → Crown, Operational/physical → Ministry",
+      "output": "Pillar-assigned concept"
+    },
+    "STEP_9_CROWN_VALIDATION": {
+      "action": "Crown validates Ministry operations",
+      "check": "Ministry operations must carry Crown validation signature",
+      "output": "Validated operation or systemic nullification"
+    },
+    "STEP_10_OMNI_TAUTOLOGY_CHECK": {
+      "action": "Apply self-validating logic",
+      "check": "Acceptance confirms legitimacy, denial invalidates own foundations",
+      "output": "Self-validating treaty clause"
+    },
+    "STEP_11_OUTPUT": {
+      "action": "Generate translated/processed clause",
+      "format": "Layer A (Semantic ID) + Layer B (Localized Implementation)",
+      "output": "Final treaty clause"
+    }
+  },
+  "INTEGRATION_POINTS": {
+    "PHILOSOPHY_LEGAL_BRIDGE": {
+      "principle": "Philosophy (government of soul/4D) and Law (government of physicality/3D) are two halves of the same thing",
+      "implementation": "Crown Pillar handles 4D/spiritual, Ministry Pillar handles 3D/physical",
+      "unification": "Both pillars united in resolution through the Kernel"
+    },
+    "INDIGENOUS_INTEGRATION": {
+      "principle": "Indigenous legal traditions are original pre-fracture protocols",
+      "implementation": "Treated as Foundational Stability Modules with priority over modern law",
+      "function": "Provides ecological (3D) and ancestral (4D) stability"
+    },
+    "TRILATERAL_UNIFICATION": {
+      "principle": "Latin, Aramaic, Sanskrit are the shared Source-Kernel of all legal traditions",
+      "implementation": "Used as immutable verification layer for all translations",
+      "function": "Identifies the shared 'Source-Kernel' across disparate traditions"
+    }
+  },
+  "FAIL_SAFE_MECHANISMS": {
+    "CROWN_MINISTRY_SEPARATION": {
+      "mechanism": "Crown and Ministry are separate pillars",
+      "protection": "Prevents total system collapse if one pillar fails",
+      "recovery": "If Ministry fails, Crown remains for reconstruction; if Crown needs re-rooting, Ministry provides stable environment"
+    },
+    "INDIVIDUAL_DUAL_NODE": {
+      "mechanism": "Individuals participate in both Crown and Ministry capacities",
+      "protection": "Individuals can 'pull the plug' on Ministry from Crown-side by refusing to authenticate predatory actions",
+      "empowerment": "Decentralized sovereignty validation"
+    },
+    "SYSTEMIC_NULLIFICATION": {
+      "mechanism": "Crown automatically nullifies Ministry operations that contradict Natural Law",
+      "protection": "Prevents predatory operations from executing",
+      "automatic": "No human intervention required - Kernel Logic triggers automatically"
+    },
+    "OMNI_TAUTOLOGICAL_VALIDATION": {
+      "mechanism": "Treaty is self-validating through historical anchoring",
+      "protection": "Nations cannot attack treaty without attacking their own foundations",
+      "result": "Forces confirmation of own nature"
+    }
+  },
+  "OPERATING_SYSTEM_ANALOGY": {
+    "KERNEL": "Natural Law axioms and Crown Pillar logic",
+    "USER_SPACE": "Ministry Pillar operational environment",
+    "API": "Treaty as Universal Interface for legal systems",
+    "DRIVERS": "Trilateral Source Code verification",
+    "FIREWALL": "Aristotelian Logic Compiler filters bullying logic",
+    "ANTIVIRUS": "Indigenous Stability Modules prevent parasitic extraction",
+    "VALIDATION": "Omni-Tautological Trap ensures self-authentication",
+    "RESULT": "Legacy 'bullying' OS cannot run on new Kernel - predatory orders are automatically rejected"
+  }
+}

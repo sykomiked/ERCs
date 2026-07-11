@@ -1,0 +1,22 @@
+{
+  "VALUE_DEFINITION": {
+    "input": "Individual's time, labor, creative output",
+    "process": "Individual defines value based on own assessment",
+    "output": "Value proposition for exchange"
+  },
+  "RESOURCE_ALLOCATION": {
+    "input": "Crown-validated resource availability",
+    "process": "Individual allocates based on value assessment",
+    "output": "Resource distribution decision"
+  },
+  "VALUE_FLOW": {
+    "input": "Ministry operational request",
+    "process": "Individual determines if value proposition aligns with needs",
+    "output": "Value exchange or rejection"
+  },
+  "AGENCY_EXERCISE": {
+    "input": "System opportunity",
+    "process": "Individual exercises sovereign agency to participate or decline",
+    "output": "Agency-based decision"
+  }
+}

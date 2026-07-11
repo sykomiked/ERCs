@@ -1,0 +1,48 @@
+{
+  "PRINCIPLE": {
+    "definition": "Accepting the treaty is an amnesty for ancestors and all others",
+    "mechanism": "Opt-in amnesty that triggers upon treaty acceptance",
+    "alternative": "If a person doesn't accept the treaty, they are also not accepting the amnesty",
+    "focus": "About relief, building relationships in the present, moving forward"
+  },
+  "SYSTEM_RESET_MECHANISM": {
+    "computing_analogy": "Cannot run new OS with 'dirty' cache files",
+    "function": "Performs a Global Cache Clear upon acceptance",
+    "amnesty_mechanism": "Opt-in amnesty turns treaty into 'Sovereign Reboot'",
+    "acceptance_path": {
+      "action": "Nation/tribe/individual accepts treaty",
+      "result": "Debt is zeroed out at kernel level",
+      "status": "Becomes part of new system"
+    },
+    "rejection_path": {
+      "action": "Nation/tribe/individual rejects treaty",
+      "result": "Remains locked in 'Bullying OS' of the past",
+      "status": "No amnesty, historical debt remains"
+    }
+  },
+  "HISTORICAL_DISPUTE_RESOLUTION": {
+    "principle": "Does no good to open up every transgression in history and arbitrate endlessly",
+    "approach": "Fresh Clean Slate Doctrine renders historical disputes legally dormant",
+    "clarification": "Not erasure of history, but technical bypass of 'historical extraction' loop",
+    "benefit": "Focuses energy on present relationship-building rather than past grievances"
+  },
+  "AMNESTY_PROTOCOL": {
+    "trigger": "Treaty acceptance (signature/ratification)",
+    "scope": "Ancestors, current participants, and all historical transgressions",
+    "effect": "Zeroes-out all historical debt and fracture-data at kernel level",
+    "baseline": "Resets legal baseline to 'Fresh Clean Slate'",
+    "condition": "Amnesty is conditional on continued adherence to treaty principles"
+  },
+  "RELIEF_AND_RELATIONSHIP_FOCUS": {
+    "principle": "About relief, building relationships in the present, moving forward",
+    "past_handling": "Acknowledges past but does not remain trapped in it",
+    "present_focus": "Builds new relationships based on shared principles",
+    "future_orientation": "Moves forward with clean slate rather than carrying historical burden"
+  },
+  "ANCESTRAL_HEALING_INTEGRATION": {
+    "connection": "Amnesty is the practical application of Fourth-Dimensional Ancestral Healing",
+    "mechanism": "By accepting amnesty, participants acknowledge ancestral fractures and choose healing",
+    "temporal_effect": "Resets the legal baseline to state of peace before historical fractures occurred",
+    "collective_benefit": "All participants receive mutual amnesty, creating shared foundation for new relationships"
+  }
+}

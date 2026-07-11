@@ -1,0 +1,115 @@
+
+# LEGAL ROSETTA STONE TRANSLATION PROMPT
+## UCI: ASCW-001-HUMANITY-UNITY
+## Target Language: Sanskrit
+
+---
+
+## KERNEL LAW AXIOM (AUTHORITATIVE SOURCE)
+**Axiom:** Cooperation is the natural mechanism through which conscious beings achieve collective equilibrium
+**Universal Principle:** Individual equilibrium requires collective cooperation
+**Kernel Command:** ENABLE_COLLECTIVE_EQUILIBRIUM
+
+This is the definitive source of meaning. All translations must align with this Natural Law principle.
+
+---
+
+## TRILATERAL ROOT VERIFICATION (IMMUTABLE LAYER)
+- **Latin:** humanitas-unitas
+- **Aramaic:** ܐܢܫܘܬܐ-ܚܕܘܬܐ (enshuta-ḥaduta)
+- **Sanskrit:** मानव-एकता (manava-ekata)
+- **Kernel Source:** All three roots emphasize the unity of conscious beings as natural state
+
+These three ancient language roots are the immutable verification layer. Modern legal traditions are derived implementations of these roots. Your translation must conceptually align with all three roots.
+
+---
+
+## NEGATIVE SPACE BRIDGING (VOID RESOLUTION)
+**Bridge:** individualism_vs_collectivism
+**Bridge Logic:** Individual and collective equilibrium are mutually dependent
+**Bridge Command:** ENABLE_MUTUAL_DEPENDENCE
+
+Identify the void between disparate legal traditions in the target culture and bridge it using this logic.
+
+---
+
+## TEMPORAL RECONCILIATION (ANCESTRAL HEALING)
+**Historical Fracture:** Division through conflict and separation
+**Kernel Reset:** RESET_TO_NATURAL_UNITY_STATE
+**Reconciliation Command:** RESTORE_ORIGINAL_UNITY
+
+Treat this clause as a Command of Reconciliation that heals historical fractures and resets the legal baseline to the Kernel state.
+
+---
+
+## TRANSLATION INSTRUCTIONS
+
+1. **CONCEPT-BASED TRANSLATION:** Translate the legal concept, not the words. Use the Kernel Axiom as the definitive source of meaning.
+
+2. **TRILATERAL ALIGNMENT:** Ensure your translation conceptually aligns with all three trilateral roots (Latin, Aramaic, Sanskrit). If the target language has ancient legal terminology that corresponds to these roots, use it.
+
+3. **VOID BRIDGING:** Identify the void between legal traditions in the target culture (e.g., Civil Law vs Customary Law) and use the Negative Space Bridge Logic to resolve it.
+
+4. **ANCESTRAL HEALING:** Write the clause as a Command of Reconciliation that heals the historical fracture described. Use the Eternal-Present tense (state of being, not future obligation).
+
+5. **HIGH-REGISTER TERMINOLOGY:** Use the most formal, archaic, or sacred legal terminology available in the target language. These registers were designed to transcend time and bind house, lineage, and ancestors.
+
+6. **NATIVE SCRIPT MANDATE:** Output ONLY in the target language's native script. No Latin/English character substitutions allowed.
+
+7. **TEMPORAL LOCALIZATION:** Localize all dates and temporal markers to the target culture's native calendar system and format.
+
+8. **CITATION PRESERVATION:** Preserve all legal citation identifiers (e.g., § T.0.2, § 1.1) exactly as immutable constants.
+
+---
+
+## CROSS-LEGAL BRIDGING REFERENCE
+- **Civil Law Terminology:** N/A
+- **Common Law Terminology:** N/A
+- **Islamic Law Terminology:** N/A
+- **Customary Law Terminology:** N/A
+
+Use the terminology appropriate to the target culture's primary legal system.
+
+---
+
+## CONTEXTUAL INTERLINK
+**Spiritual Supremacy Clause:** § 1.1
+**Grace of Somalia:** NS § 11/1111
+**Symbiotic Mandate:** N/A
+
+Ensure your translation favors the treaty's internal logic over local law literalism.
+
+---
+
+## OUTPUT FORMAT
+Provide the translation in the following format:
+
+```markdown
+<!-- ASCW-UCI: ASCW-001-HUMANITY-UNITY -->
+<!-- SEMANTIC MEANING: [semantic meaning] -->
+<!-- TRILATERAL ROOTS: [trilateral roots in target script] -->
+<!-- CONTEXTUAL LOGIC: [contextual logic references] -->
+<!-- CROSS-LEGAL BRIDGING: [cross-legal terminology in target language] -->
+<!-- FOURTH DIMENSION (ANCESTRAL HEALING): [temporal fracture, causal rectification, eternal present, high-register phrasing, ancestral binding] -->
+<!-- NATURAL LAW KERNEL: [axiom, universal principle, kernel command] -->
+<!-- TRILATERAL VERIFICATION: [kernel source] -->
+<!-- NEGATIVE SPACE BRIDGING: [bridge, bridge logic, bridge command] -->
+<!-- TEMPORAL RECONCILIATION: [historical fracture, kernel reset, reconciliation command] -->
+
+[Legal text in target language's native script]
+```
+
+---
+
+## QUALITY CHECKLIST
+Before finalizing, verify:
+- [ ] Translation aligns with Kernel Axiom
+- [ ] Translation conceptually aligns with all three trilateral roots
+- [ ] Void between legal traditions is bridged
+- [ ] Clause functions as Command of Reconciliation
+- [ ] High-register legal terminology is used
+- [ ] Only native script is used (no Latin/English substitutions)
+- [ ] Dates are localized to native calendar
+- [ ] Citation identifiers are preserved exactly
+- [ ] Eternal-Present tense is used (not future obligation)
+- [ ] Contextual Interlink is embedded

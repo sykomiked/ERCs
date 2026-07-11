@@ -1,0 +1,58 @@
+{
+  "JUSTICE": {
+    "axiom": "Justice is the restoration of equilibrium to the natural order",
+    "derivation": "From Latin 'jus' (right/law) + Sanskrit 'yukta' (yoked/connected)",
+    "universal_principle": "All beings seek equilibrium; justice is the mechanism that restores it",
+    "temporal_consistency": "Consistent across all civilizations: Ma'at (Egypt), Dharma (India), Tao (China)",
+    "kernel_command": "RESTORE_EQUILIBRIUM"
+  },
+  "SOVEREIGNTY": {
+    "axiom": "Sovereignty is the self-determination of conscious beings in alignment with natural order",
+    "derivation": "From Latin 'superanus' (above) + Sanskrit 'sva' (self)",
+    "universal_principle": "Every conscious being has inherent right to self-determination",
+    "temporal_consistency": "Consistent across all civilizations: Moko (Maori), Svadharma (India)",
+    "kernel_command": "AFFIRM_SELF_DETERMINATION"
+  },
+  "PEACE": {
+    "axiom": "Peace is the natural state of harmony when equilibrium is maintained",
+    "derivation": "From Latin 'pax' + Aramaic 'shlama' (wholeness/completeness)",
+    "universal_principle": "Harmony is the default state; conflict is deviation from natural order",
+    "temporal_consistency": "Consistent across all civilizations: Shalom (Hebrew), Salaam (Arabic)",
+    "kernel_command": "MAINTAIN_HARMONY"
+  },
+  "PROSPERITY": {
+    "axiom": "Prosperity is the natural flow of abundance when systems are in equilibrium",
+    "derivation": "From Latin 'prospere' (favorable) + Sanskrit 'śrī' (splendor/abundance)",
+    "universal_principle": "Abundance flows naturally when systems are aligned with natural order",
+    "temporal_consistency": "Consistent across all civilizations: Pono (Hawaiian), Ashirvad (Sanskrit)",
+    "kernel_command": "ENABLE_FLOW_OF_ABUNDANCE"
+  },
+  "COOPERATION": {
+    "axiom": "Cooperation is the natural mechanism through which conscious beings achieve collective equilibrium",
+    "derivation": "From Latin 'co-' (together) + 'operari' (work) + Sanskrit 'sahā' (together)",
+    "universal_principle": "Individual equilibrium requires collective cooperation",
+    "temporal_consistency": "Consistent across all civilizations: Ubuntu (Africa), Hozho (Navajo)",
+    "kernel_command": "ENABLE_COLLECTIVE_EQUILIBRIUM"
+  },
+  "EQUITY": {
+    "axiom": "Equity is the proportional distribution that maintains equilibrium",
+    "derivation": "From Latin 'aequitas' (equality/fairness) + Sanskrit 'samatā' (equality)",
+    "universal_principle": "Proportional distribution is required for system stability",
+    "temporal_consistency": "Consistent across all civilizations: Mizan (Arabic), Tian (Chinese)",
+    "kernel_command": "MAINTAIN_PROPORTIONAL_DISTRIBUTION"
+  },
+  "GOVERNANCE": {
+    "axiom": "Governance is the stewardship of collective equilibrium",
+    "derivation": "From Latin 'gubernare' (to steer/rule) + Sanskrit 'pāla' (protector/guardian)",
+    "universal_principle": "Governance exists to maintain collective equilibrium, not to dominate",
+    "temporal_consistency": "Consistent across all civilizations: Ra'ad (Arabic), Danda (Sanskrit)",
+    "kernel_command": "STEER_COLLECTIVE_EQUILIBRIUM"
+  },
+  "DIPLOMACY": {
+    "axiom": "Diplomacy is the art of reconciling differences through understanding of shared equilibrium",
+    "derivation": "From Greek 'diploma' (folded document) + Sanskrit 'samvāda' (dialogue)",
+    "universal_principle": "Differences are resolved through understanding shared natural order",
+    "temporal_consistency": "Consistent across all civilizations: Hohodani (Iroquois), Musyawarah (Malay)",
+    "kernel_command": "RECONCILE_DIFFERENCES"
+  }
+}

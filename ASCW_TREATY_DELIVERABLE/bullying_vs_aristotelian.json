@@ -1,0 +1,32 @@
+{
+  "SOVEREIGNTY": {
+    "bullying_logic": "Sovereignty is the right to dominate and control others through force",
+    "aristotelian_logic": "Sovereignty is the self-determination of conscious beings in alignment with Natural Law",
+    "telos": "Self-determination and alignment with natural order"
+  },
+  "JUSTICE": {
+    "bullying_logic": "Justice is the enforcement of rules by the powerful against the weak",
+    "aristotelian_logic": "Justice is the restoration of equilibrium to the natural order",
+    "telos": "Restoration of harmony and balance"
+  },
+  "PROPERTY": {
+    "bullying_logic": "Property is the exclusive right to extract value from resources",
+    "aristotelian_logic": "Property is stewardship of resources in alignment with Natural Law",
+    "telos": "Sustainable stewardship and mutual benefit"
+  },
+  "DEBT": {
+    "bullying_logic": "Debt is a tool for extracting future labor through obligation",
+    "aristotelian_logic": "Debt is a mutual obligation for reciprocal benefit",
+    "telos": "Reciprocal exchange and mutual prosperity"
+  },
+  "CONTRACT": {
+    "bullying_logic": "Contract is a binding agreement enforced by penalty",
+    "aristotelian_logic": "Contract is a mutual commitment to shared purpose",
+    "telos": "Cooperation and shared benefit"
+  },
+  "AUTHORITY": {
+    "bullying_logic": "Authority is the power to compel obedience through force",
+    "aristotelian_logic": "Authority is the legitimate exercise of responsibility in service to the common good",
+    "telos": "Service and responsibility"
+  }
+}

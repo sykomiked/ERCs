@@ -1,0 +1,372 @@
+{
+  "PRINCIPLE": {
+    "definition": "Verify correct rendering across all 180+ languages",
+    "purpose": "Ensure all native script characters render correctly with proper encoding and font support",
+    "method": "UTF-8 encoding validation, font support verification, character rendering tests",
+    "scope": "All 18 script families and 180+ languages"
+  },
+  "UTF8_ENCODING_VALIDATION": {
+    "principle": "Verify UTF-8 encoding for all characters",
+    "test_cases": {
+      "basic_multilingual_plane": "Characters in U+0000 to U+FFFF",
+      "supplementary_multilingual_plane": "Characters in U+10000 to U+10FFFF",
+      "combining_characters": "Diacritical marks and combining sequences",
+      "right_to_left": "RTL characters for Arabic, Hebrew, etc.",
+      "complex_scripts": "Indic, Arabic, Thai, Khmer complex scripts"
+    },
+    "validation_steps": [
+      "Verify document encoding is UTF-8",
+      "Check for character encoding errors",
+      "Validate Unicode normalization",
+      "Test character preservation during save/load",
+      "Verify BOM (Byte Order Mark) handling"
+    ],
+    "pass_criteria": "All characters encode and decode correctly in UTF-8"
+  },
+  "SCRIPT_FAMILY_RENDERING_TESTS": {
+    "latin_script": {
+      "test_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+      "special_requirements": [
+        "Extended Latin characters",
+        "Diacritical marks",
+        "Ligatures"
+      ],
+      "rendering_issues": [
+        "Missing diacritics",
+        "Incorrect ligatures",
+        "Font substitution"
+      ]
+    },
+    "cyrillic_script": {
+      "test_characters": "АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдежзийклмнопрстуфхцчшщъыьэюя",
+      "special_requirements": [
+        "Full Cyrillic character set",
+        "Historical characters",
+        "Serbian/Macedonian variants"
+      ],
+      "rendering_issues": [
+        "Missing historical characters",
+        "Font substitution",
+        "Incorrect variants"
+      ]
+    },
+    "arabic_script": {
+      "test_characters": "ابتثجحخدذرزسشصضطظعغفقكلمنهوي",
+      "special_requirements": [
+        "Right-to-left rendering",
+        "Ligature support",
+        "Diacritic support",
+        "Contextual forms"
+      ],
+      "rendering_issues": [
+        "RTL direction",
+        "Missing ligatures",
+        "Incorrect diacritics",
+        "Contextual form errors"
+      ]
+    },
+    "chinese_script": {
+      "test_characters": "的一是在不了有和人这中大为上个国我以要他时来用们生到作地于出就分对成会可主发年动同工也能下过子说产种面而方后多定行学法所民得经十三之进着等部度家电力里如水化高自二理起小物现实加量都两体制机当使点从业本去把性好应开它合还因由其些然前外天政四日那社义事平形相全表间样与关各重新线内数正心反你明看原又么利比或但质气第向道命此变条只没结解问意建月公无系军很情者最立代想已通并提直题党程展五果料象员革位入常文总次品式活设及管特件长求老头基资边流路级少图山统接知较将组见计别她手角期根论运政指几九区强放决西被干做必战先回则任取完举科击八",
+      "special_requirements": [
+        "Full CJK character set",
+        "Traditional/Simplified variants",
+        "Full-width characters"
+      ],
+      "rendering_issues": [
+        "Missing characters",
+        "Variant mismatch",
+        "Font substitution",
+        "Width errors"
+      ]
+    },
+    "devanagari_script": {
+      "test_characters": "अआइईउऊऋऌऍएऐऑओऔकखगघङचछजझञटठडढणतथदधनपफबभमयरलळवशषसह",
+      "special_requirements": [
+        "Conjunct support",
+        "Vowel sign support",
+        "Diacritic support",
+        "Complex script rendering"
+      ],
+      "rendering_issues": [
+        "Missing conjuncts",
+        "Incorrect vowel signs",
+        "Diacritic errors",
+        "Rendering engine issues"
+      ]
+    },
+    "hebrew_script": {
+      "test_characters": "אבגדהוזחטיכלמנסעפצקרשת",
+      "special_requirements": [
+        "Right-to-left rendering",
+        "Niqqud support",
+        "Cantillation marks"
+      ],
+      "rendering_issues": [
+        "RTL direction",
+        "Missing Niqqud",
+        "Cantillation mark errors"
+      ]
+    },
+    "greek_script": {
+      "test_characters": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψω",
+      "special_requirements": [
+        "Ancient Greek support",
+        "Polytonic Greek support",
+        "Diacritic support"
+      ],
+      "rendering_issues": [
+        "Missing ancient characters",
+        "Polytonic errors",
+        "Diacritic errors"
+      ]
+    },
+    "armenian_script": {
+      "test_characters": "ԱԲԳԴԵԶԷԸԹԺԻԼԽԾԿՀՁՂՃՄՅՆՇՈՉՊՋՌՍՎՏՐՑՒՓՔՕՖ",
+      "special_requirements": [
+        "Classical Armenian support",
+        "Eastern/Western variants"
+      ],
+      "rendering_issues": [
+        "Variant mismatch",
+        "Missing classical characters"
+      ]
+    },
+    "geez_script": {
+      "test_characters": "ሀለሐመሠረሰሸቀበተቸኀነኘአከኰኸዀወዐዘዠየደዸጀገጐጘጠጨጰጸፀፈፐ",
+      "special_requirements": [
+        "Full Ethiopic character set",
+        "Geez script support"
+      ],
+      "rendering_issues": [
+        "Missing characters",
+        "Font substitution",
+        "Rendering engine issues"
+      ]
+    },
+    "bengali_script": {
+      "test_characters": "অআইঈউঊঋঌএঐওঔকখগঘঙচছজঝঞটঠডঢণতথদধনপফবভমযরলশষসহ",
+      "special_requirements": [
+        "Conjunct support",
+        "Vowel sign support",
+        "Assamese variants"
+      ],
+      "rendering_issues": [
+        "Missing conjuncts",
+        "Assamese variant errors",
+        "Diacritic errors"
+      ]
+    },
+    "tamil_script": {
+      "test_characters": "அஆஇஈஉஊஎஏஐஒஓஔகஙசஜஞடணதநபமயரறலளழவஶஷஸஹ",
+      "special_requirements": [
+        "Conjunct support",
+        "Grantha character support",
+        "Diacritic support"
+      ],
+      "rendering_issues": [
+        "Missing conjuncts",
+        "Grantha character errors",
+        "Diacritic errors"
+      ]
+    },
+    "telugu_script": {
+      "test_characters": "అఆఇఈఉఊఋఌఎఏఐఒఓఔకఖగఘఙచఛజఝఞటఠడఢణతథదధనపఫబభమయరఱలళవశషసహ",
+      "special_requirements": [
+        "Conjunct support",
+        "Vowel sign support",
+        "Diacritic support"
+      ],
+      "rendering_issues": [
+        "Missing conjuncts",
+        "Vowel sign errors",
+        "Diacritic errors"
+      ]
+    },
+    "thai_script": {
+      "test_characters": "กขฃคฅฆงจฉชซฌญฎฏฐฑฒณดตถทธนบปผฝพฟภมยรฤลฦวศษสหฬอฮ",
+      "special_requirements": [
+        "Complex script rendering",
+        "Tone mark support",
+        "Diacritic support"
+      ],
+      "rendering_issues": [
+        "Tone mark errors",
+        "Diacritic errors",
+        "Rendering engine issues"
+      ]
+    },
+    "burmese_script": {
+      "test_characters": "ကခဂဃငစဆဇဈဉညဋဌဍဎဏတထဒဓနပဖဗဘမယရလဝသဟဠအ",
+      "special_requirements": [
+        "Complex script rendering",
+        "Conjunct support",
+        "Diacritic support"
+      ],
+      "rendering_issues": [
+        "Missing conjuncts",
+        "Diacritic errors",
+        "Rendering engine issues"
+      ]
+    },
+    "khmer_script": {
+      "test_characters": "កខគឃងចឆជឈញដឋឌឍណតថទធនបផពភមយរលវសហឡអ",
+      "special_requirements": [
+        "Complex script rendering",
+        "Conjunct support",
+        "Diacritic support"
+      ],
+      "rendering_issues": [
+        "Missing conjuncts",
+        "Diacritic errors",
+        "Rendering engine issues"
+      ]
+    },
+    "korean_script": {
+      "test_characters": "가나다라마바사아자차카타파하",
+      "special_requirements": [
+        "Hangul syllable support",
+        "Jamo support",
+        "Full-width characters"
+      ],
+      "rendering_issues": [
+        "Missing syllables",
+        "Jamo errors",
+        "Width errors"
+      ]
+    },
+    "japanese_script": {
+      "test_characters": "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン",
+      "special_requirements": [
+        "Hiragana/Katakana support",
+        "Kanji support",
+        "Full-width characters"
+      ],
+      "rendering_issues": [
+        "Missing characters",
+        "Width errors",
+        "Font substitution"
+      ]
+    },
+    "sinhala_script": {
+      "test_characters": "අආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕකඛගඝඞඟචඡජඣඤඥඦටඨඩඪණඬතථදධනඳපඵබභමයරලවශෂසහ",
+      "special_requirements": [
+        "Complex script rendering",
+        "Conjunct support",
+        "Diacritic support"
+      ],
+      "rendering_issues": [
+        "Missing conjuncts",
+        "Diacritic errors",
+        "Rendering engine issues"
+      ]
+    }
+  },
+  "RENDERING_TEST_SUITE": {
+    "character_encoding_test": {
+      "name": "Character Encoding Test",
+      "procedure": [
+        "Encode test characters to UTF-8",
+        "Decode from UTF-8",
+        "Verify character preservation",
+        "Check for encoding errors"
+      ],
+      "pass_criteria": "All characters encode and decode correctly"
+    },
+    "font_support_test": {
+      "name": "Font Support Test",
+      "procedure": [
+        "Test character rendering with required fonts",
+        "Test character rendering with fallback fonts",
+        "Identify missing characters",
+        "Check for font substitution"
+      ],
+      "pass_criteria": "All characters render with required or fallback fonts"
+    },
+    "complex_script_test": {
+      "name": "Complex Script Test",
+      "procedure": [
+        "Test conjunct rendering (Indic scripts)",
+        "Test ligature rendering (Arabic)",
+        "Test diacritic rendering (all scripts)",
+        "Test contextual form rendering (Arabic)"
+      ],
+      "pass_criteria": "All complex script features render correctly"
+    },
+    "rtl_test": {
+      "name": "Right-to-Left Test",
+      "procedure": [
+        "Test RTL direction (Arabic, Hebrew)",
+        "Test bidirectional text",
+        "Test RTL/LTR mixing",
+        "Verify correct visual order"
+      ],
+      "pass_criteria": "RTL text renders in correct visual order"
+    },
+    "pdf_rendering_test": {
+      "name": "PDF Rendering Test",
+      "procedure": [
+        "Generate PDF with test characters",
+        "Verify character rendering in PDF",
+        "Check for font embedding",
+        "Test PDF across different viewers"
+      ],
+      "pass_criteria": "All characters render correctly in PDF"
+    }
+  },
+  "EMBEDDED_FONT_STRATEGY": {
+    "recommended_fonts": {
+      "noto_sans": "Covers Latin, Cyrillic, Greek, Arabic, Hebrew, Armenian, Georgian, Ethiopic",
+      "noto_sans_cjk": "Covers Chinese, Japanese, Korean (Simplified and Traditional)",
+      "noto_sans_indic": "Covers Devanagari, Bengali, Tamil, Telugu, Kannada, Malayalam, Sinhala",
+      "noto_sans_thai": "Covers Thai",
+      "noto_sans_myanmar": "Covers Burmese",
+      "noto_sans_khmer": "Covers Khmer"
+    },
+    "embedding_protocol": [
+      "Embed Noto Sans fonts in PDF",
+      "Subset fonts to include only used characters",
+      "Optimize font embedding for file size",
+      "Test embedded font rendering"
+    ],
+    "licensing": "Noto fonts are licensed under SIL Open Font License (OFL) - free for embedding"
+  },
+  "RENDERING_ISSUE_RESOLUTION": {
+    "missing_characters": {
+      "severity": "Critical",
+      "action": "Use comprehensive font (Noto Sans family)",
+      "timeline": "Immediate"
+    },
+    "font_substitution": {
+      "severity": "High",
+      "action": "Embed required fonts in document",
+      "timeline": "Within 24 hours"
+    },
+    "rtl_errors": {
+      "severity": "High",
+      "action": "Use proper bidirectional text handling",
+      "timeline": "Within 24 hours"
+    },
+    "complex_script_errors": {
+      "severity": "High",
+      "action": "Use rendering engine with complex script support",
+      "timeline": "Within 24 hours"
+    },
+    "pdf_rendering_errors": {
+      "severity": "Medium",
+      "action": "Embed fonts and test PDF generation",
+      "timeline": "Within 48 hours"
+    }
+  },
+  "VALIDATION_REPORT": {
+    "summary": {
+      "total_script_families_tested": "Count of script families tested",
+      "total_characters_tested": "Count of characters tested",
+      "encoding_errors": "Count of encoding errors",
+      "rendering_errors": "Count of rendering errors",
+      "fonts_missing": "Count of missing fonts"
+    },
+    "script_family_results": "Results for each script family",
+    "character_level_results": "Results for each character",
+    "recommendations": "Recommendations for fixing rendering issues"
+  }
+}

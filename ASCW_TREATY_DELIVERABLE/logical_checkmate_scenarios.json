@@ -1,0 +1,22 @@
+{
+  "SCENARIO_1_SOVEREIGNTY": {
+    "modern_claim": "We have absolute sovereignty",
+    "treaty_response": "Sovereignty is self-determination in alignment with Natural Law (Aristotelian definition)",
+    "trap": "If you claim absolute sovereignty, you claim to be above Natural Law. But your own legal tradition derives from Natural Law. Therefore, you deny your own foundation."
+  },
+  "SCENARIO_2_PROPERTY": {
+    "modern_claim": "We have exclusive property rights",
+    "treaty_response": "Property is stewardship in alignment with Natural Law (Indigenous definition)",
+    "trap": "If you claim exclusive extraction rights, you claim to be above ecological law. But your own survival depends on ecological systems. Therefore, you deny your own survival foundation."
+  },
+  "SCENARIO_3_JUSTICE": {
+    "modern_claim": "Our justice system is supreme",
+    "treaty_response": "Justice is restoration of equilibrium to Natural Law (Aristotelian definition)",
+    "trap": "If you claim your justice system is supreme without Natural Law alignment, you claim justice is arbitrary. But your own legal tradition claims justice is based on universal principles. Therefore, you deny your own concept of justice."
+  },
+  "SCENARIO_4_AUTHORITY": {
+    "modern_claim": "We have the authority to compel obedience",
+    "treaty_response": "Authority is legitimate exercise of responsibility in service to common good (Aristotelian definition)",
+    "trap": "If you claim authority to compel, you claim authority is based on force. But your own legal tradition claims authority is based on legitimacy. Therefore, you deny your own concept of authority."
+  }
+}

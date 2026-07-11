@@ -1,0 +1,397 @@
+{
+  "PRINCIPLE": {
+    "definition": "Create language-specific compilation protocols for each legal tradition",
+    "purpose": "Ensure proper native generation for each legal tradition",
+    "method": "Define compilation rules for Civil Law, Common Law, Islamic Law, Customary Law, etc.",
+    "integration": "Each protocol integrates with Master Protocol and Native Syntax Generator"
+  },
+  "LEGAL_TRADITION_PROTOCOLS": {
+    "CIVIL_LAW_PROTOCOL": {
+      "tradition": "Civil Law",
+      "regions": [
+        "France",
+        "Germany",
+        "Italy",
+        "Spain",
+        "Portugal",
+        "Latin America",
+        "Quebec"
+      ],
+      "characteristics": {
+        "codified_system": "Based on comprehensive codes",
+        "inquisitorial_procedure": "Judge-led investigation",
+        "formal_structure": "Hierarchical legal structure",
+        "written_emphasis": "Emphasis on written law"
+      },
+      "compilation_rules": {
+        "code_structure": "Generate treaty in code format (articles, sections)",
+        "hierarchical_organization": "Maintain hierarchical legal structure",
+        "formal_language": "Use formal, precise legal terminology",
+        "written_primacy": "Emphasize written law over precedent"
+      },
+      "native_generation": {
+        "french": "Use French Civil Law terminology (Code Civil, Code Pénal)",
+        "german": "Use German Civil Law terminology (BGB, StGB)",
+        "italian": "Use Italian Civil Law terminology (Codice Civile)",
+        "spanish": "Use Spanish Civil Law terminology (Código Civil)",
+        "portuguese": "Use Portuguese Civil Law terminology (Código Civil)"
+      },
+      "kernel_integration": {
+        "natural_law": "Natural Law as foundation of legal codes",
+        "axiom_application": "Apply Natural Law axioms to code structure",
+        "tri_pillar": "Map Crown/Ministry/Individual to civil law hierarchy"
+      }
+    },
+    "COMMON_LAW_PROTOCOL": {
+      "tradition": "Common Law",
+      "regions": [
+        "UK",
+        "US",
+        "Canada (except Quebec)",
+        "Australia",
+        "New Zealand",
+        "India",
+        "Pakistan"
+      ],
+      "characteristics": {
+        "precedent_based": "Based on judicial decisions (stare decisis)",
+        "adversarial_procedure": "Party-led litigation",
+        "flexible_structure": "Flexible legal structure",
+        "case_law_emphasis": "Emphasis on case law"
+      },
+      "compilation_rules": {
+        "case_law_format": "Generate treaty with case law integration",
+        "precedent_structure": "Maintain precedent-based structure",
+        "practical_language": "Use practical, case-oriented terminology",
+        "flexible_organization": "Allow flexible legal organization"
+      },
+      "native_generation": {
+        "english": "Use English Common Law terminology (precedent, equity, tort)",
+        "american": "Use American Common Law terminology (constitutional, statutory)",
+        "canadian": "Use Canadian Common Law terminology (Charter, provincial)",
+        "australian": "Use Australian Common Law terminology (High Court, federal)",
+        "indian": "Use Indian Common Law terminology (Constitution, Supreme Court)"
+      },
+      "kernel_integration": {
+        "natural_law": "Natural Law as foundation of common law principles",
+        "axiom_application": "Apply Natural Law axioms to precedent structure",
+        "tri_pillar": "Map Crown/Ministry/Individual to common law hierarchy"
+      }
+    },
+    "ISLAMIC_LAW_PROTOCOL": {
+      "tradition": "Islamic Law (Sharia)",
+      "regions": [
+        "Saudi Arabia",
+        "Iran",
+        "Pakistan",
+        "Indonesia",
+        "Malaysia",
+        "Egypt",
+        "Nigeria"
+      ],
+      "characteristics": {
+        "divine_source": "Based on Quran and Sunnah",
+        "fiqh_interpretation": "Islamic jurisprudence (fiqh)",
+        "ethical_foundation": "Ethical and moral foundation",
+        "scholarly_consensus": "Ijma (scholarly consensus)"
+      },
+      "compilation_rules": {
+        "sharia_structure": "Generate treaty in Sharia-compatible format",
+        "fiqh_integration": "Integrate fiqh principles",
+        "ethical_language": "Use ethical and moral terminology",
+        "scholarly_format": "Maintain scholarly consensus format"
+      },
+      "native_generation": {
+        "arabic": "Use Arabic Sharia terminology (Quran, Sunnah, Fiqh, Ijma)",
+        "persian": "Use Persian Islamic law terminology (Sharia, Fiqh)",
+        "urdu": "Use Urdu Islamic law terminology (Sharia, Fiqh)",
+        "malay": "Use Malay Islamic law terminology (Syariah, Fiqh)",
+        "indonesian": "Use Indonesian Islamic law terminology (Syariah, Fiqh)"
+      },
+      "kernel_integration": {
+        "natural_law": "Natural Law as divine law (Sharia)",
+        "axiom_application": "Apply Natural Law axioms to Sharia principles",
+        "tri_pillar": "Map Crown/Ministry/Individual to Islamic governance"
+      }
+    },
+    "CUSTOMARY_LAW_PROTOCOL": {
+      "tradition": "Customary Law",
+      "regions": [
+        "Indigenous communities worldwide",
+        "Africa",
+        "Pacific Islands",
+        "Arctic regions"
+      ],
+      "characteristics": {
+        "ancestral_wisdom": "Based on ancestral wisdom",
+        "oral_tradition": "Often oral tradition",
+        "community_consensus": "Community-based decision making",
+        "natural_harmony": "Harmony with natural order"
+      },
+      "compilation_rules": {
+        "customary_format": "Generate treaty in customary law format",
+        "ancestral_integration": "Integrate ancestral wisdom",
+        "community_language": "Use community-oriented terminology",
+        "natural_harmony_emphasis": "Emphasize harmony with natural order"
+      },
+      "native_generation": {
+        "maori": "Use Māori customary law terminology (tikanga, kaitiakitanga)",
+        "navajo": "Use Navajo customary law terminology (Hózhó, K'é)",
+        "yoruba": "Use Yoruba customary law terminology (àṣà, ìbà)",
+        "igbo": "Use Igbo customary law terminology (omenala, nkịtị)",
+        "quechua": "Use Quechua customary law terminology (ayni, mink'a)"
+      },
+      "kernel_integration": {
+        "natural_law": "Natural Law as ancestral wisdom",
+        "axiom_application": "Apply Natural Law axioms to customary principles",
+        "tri_pillar": "Map Crown/Ministry/Individual to customary governance"
+      }
+    },
+    "SOCIALIST_LAW_PROTOCOL": {
+      "tradition": "Socialist Law",
+      "regions": [
+        "China",
+        "Vietnam",
+        "Cuba",
+        "North Korea",
+        "Laos"
+      ],
+      "characteristics": {
+        "social_harmony": "Based on social harmony",
+        "state_centric": "State-centered legal system",
+        "collective_interest": "Emphasis on collective interest",
+        "planned_economy": "Integration with planned economy"
+      },
+      "compilation_rules": {
+        "socialist_format": "Generate treaty in socialist law format",
+        "harmony_integration": "Integrate social harmony principles",
+        "collective_language": "Use collective-oriented terminology",
+        "state_structure": "Maintain state-centered structure"
+      },
+      "native_generation": {
+        "chinese": "Use Chinese socialist law terminology (法治, 和谐, 集体)",
+        "vietnamese": "Use Vietnamese socialist law terminology (pháp luật, hòa bình)",
+        "korean": "Use Korean socialist law terminology (법률, 조화)",
+        "cuban": "Use Cuban socialist law terminology (ley, armonía)"
+      },
+      "kernel_integration": {
+        "natural_law": "Natural Law as social harmony",
+        "axiom_application": "Apply Natural Law axioms to socialist principles",
+        "tri_pillar": "Map Crown/Ministry/Individual to socialist governance"
+      }
+    },
+    "MIXED_SYSTEMS_PROTOCOL": {
+      "tradition": "Mixed Legal Systems",
+      "regions": [
+        "South Africa",
+        "Philippines",
+        "Japan",
+        "Scandinavia",
+        "Israel"
+      ],
+      "characteristics": {
+        "hybrid_structure": "Combination of multiple traditions",
+        "adaptation": "Adaptation to local context",
+        "flexible_integration": "Flexible integration of principles",
+        "pragmatic_approach": "Pragmatic legal approach"
+      },
+      "compilation_rules": {
+        "hybrid_format": "Generate treaty in hybrid format",
+        "adaptation_integration": "Integrate local adaptations",
+        "flexible_language": "Use flexible, adaptive terminology",
+        "pragmatic_structure": "Maintain pragmatic structure"
+      },
+      "native_generation": {
+        "south_african": "Use South African mixed law terminology (Roman-Dutch + Common Law)",
+        "philippine": "Use Philippine mixed law terminology (Civil + Customary)",
+        "japanese": "Use Japanese mixed law terminology (Civil + Customary)",
+        "scandinavian": "Use Scandinavian mixed law terminology (Civil + Customary)",
+        "israeli": "Use Israeli mixed law terminology (Common + Civil + Religious)"
+      },
+      "kernel_integration": {
+        "natural_law": "Natural Law as universal foundation",
+        "axiom_application": "Apply Natural Law axioms to hybrid principles",
+        "tri_pillar": "Map Crown/Ministry/Individual to mixed governance"
+      }
+    }
+  },
+  "REGIONAL_PROTOCOLS": {
+    "AFRICAN_PROTOCOLS": {
+      "north_africa": {
+        "tradition": "Islamic Law + Civil Law",
+        "languages": [
+          "Arabic",
+          "French",
+          "Berber"
+        ],
+        "special_rules": "Integrate Sharia with Civil Law codes"
+      },
+      "west_africa": {
+        "tradition": "Customary Law + Civil Law",
+        "languages": [
+          "French",
+          "English",
+          "Indigenous"
+        ],
+        "special_rules": "Integrate Customary Law with Civil Law codes"
+      },
+      "east_africa": {
+        "tradition": "Customary Law + Common Law",
+        "languages": [
+          "English",
+          "Swahili",
+          "Indigenous"
+        ],
+        "special_rules": "Integrate Customary Law with Common Law"
+      },
+      "southern_africa": {
+        "tradition": "Roman-Dutch Law + Customary Law",
+        "languages": [
+          "English",
+          "Afrikaans",
+          "Indigenous"
+        ],
+        "special_rules": "Integrate Roman-Dutch Law with Customary Law"
+      }
+    },
+    "ASIAN_PROTOCOLS": {
+      "east_asia": {
+        "tradition": "Civil Law + Confucian principles",
+        "languages": [
+          "Chinese",
+          "Japanese",
+          "Korean"
+        ],
+        "special_rules": "Integrate Confucian principles with Civil Law"
+      },
+      "south_asia": {
+        "tradition": "Common Law + Hindu Law + Islamic Law",
+        "languages": [
+          "Hindi",
+          "Urdu",
+          "Bengali",
+          "Tamil"
+        ],
+        "special_rules": "Integrate Hindu/Islamic law with Common Law"
+      },
+      "southeast_asia": {
+        "tradition": "Civil Law + Customary Law + Islamic Law",
+        "languages": [
+          "Indonesian",
+          "Malay",
+          "Thai",
+          "Vietnamese"
+        ],
+        "special_rules": "Integrate Customary/Islamic law with Civil Law"
+      }
+    },
+    "EUROPEAN_PROTOCOLS": {
+      "continental_europe": {
+        "tradition": "Civil Law",
+        "languages": [
+          "French",
+          "German",
+          "Italian",
+          "Spanish"
+        ],
+        "special_rules": "Standard Civil Law protocols"
+      },
+      "british_isles": {
+        "tradition": "Common Law",
+        "languages": [
+          "English",
+          "Irish",
+          "Welsh",
+          "Scottish Gaelic"
+        ],
+        "special_rules": "Standard Common Law protocols"
+      },
+      "nordic_countries": {
+        "tradition": "Mixed Civil Law + Customary Law",
+        "languages": [
+          "Swedish",
+          "Norwegian",
+          "Danish",
+          "Finnish"
+        ],
+        "special_rules": "Integrate Customary Law with Civil Law"
+      }
+    },
+    "AMERICAS_PROTOCOLS": {
+      "north_america": {
+        "tradition": "Common Law",
+        "languages": [
+          "English",
+          "French (Quebec)"
+        ],
+        "special_rules": "Common Law with Civil Law for Quebec"
+      },
+      "latin_america": {
+        "tradition": "Civil Law",
+        "languages": [
+          "Spanish",
+          "Portuguese",
+          "Indigenous"
+        ],
+        "special_rules": "Civil Law with Indigenous Customary Law"
+      },
+      "caribbean": {
+        "tradition": "Common Law + Civil Law",
+        "languages": [
+          "English",
+          "French",
+          "Spanish",
+          "Dutch"
+        ],
+        "special_rules": "Mixed Common Law and Civil Law"
+      }
+    },
+    "MIDDLE_EAST_PROTOCOLS": {
+      "arabian_peninsula": {
+        "tradition": "Islamic Law",
+        "languages": [
+          "Arabic"
+        ],
+        "special_rules": "Pure Islamic Law protocols"
+      },
+      "levant": {
+        "tradition": "Civil Law + Islamic Law",
+        "languages": [
+          "Arabic",
+          "French"
+        ],
+        "special_rules": "Integrate Islamic Law with Civil Law"
+      },
+      "iran": {
+        "tradition": "Islamic Law + Civil Law",
+        "languages": [
+          "Persian"
+        ],
+        "special_rules": "Integrate Islamic Law with Civil Law"
+      },
+      "turkey": {
+        "tradition": "Civil Law",
+        "languages": [
+          "Turkish"
+        ],
+        "special_rules": "Secular Civil Law protocols"
+      }
+    }
+  },
+  "COMPILATION_PROCESS": {
+    "step_1_identify": "Identify legal tradition and region",
+    "step_2_select": "Select appropriate protocol",
+    "step_3_apply": "Apply protocol-specific rules",
+    "step_4_generate": "Generate native syntax",
+    "step_5_validate": "Validate against tradition requirements",
+    "step_6_integrate": "Integrate with Master Protocol"
+  },
+  "VALIDATION_CHECKLIST": {
+    "legal_tradition": "Verify correct legal tradition protocol",
+    "regional_context": "Verify correct regional protocol",
+    "native_syntax": "Verify native syntax generation",
+    "kernel_integration": "Verify kernel integration",
+    "natural_law": "Verify Natural Law alignment",
+    "tri_pillar": "Verify Tri-Pillar mapping"
+  }
+}

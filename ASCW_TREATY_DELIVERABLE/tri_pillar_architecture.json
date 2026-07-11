@@ -1,0 +1,50 @@
+{
+  "CROWN_PILLAR": {
+    "domain": "LOGIC_ROOT_NODE",
+    "function": "GOVERNANCE_SOVEREIGNTY",
+    "responsibilities": [
+      "Sovereignty validation",
+      "Ancestral Truth preservation",
+      "Natural Law axioms",
+      "Root Certificate Authority",
+      "System integrity verification",
+      "Authority authentication"
+    ],
+    "role": "The 'Root' node - validates authority and ancestral integrity",
+    "ensures": "System remains 'Hard-Coded' to Truth",
+    "temporal_scope": "4D - Ancestral, spiritual, eternal principles",
+    "individual_role": "Holds Sovereignty - ancestral line, moral compass, connection to Natural Law"
+  },
+  "MINISTRY_PILLAR": {
+    "domain": "EXECUTION_OS_NODE",
+    "function": "DIPLOMACY_EXECUTION",
+    "responsibilities": [
+      "Governance operations",
+      "Diplomatic mission execution",
+      "Operational infrastructure",
+      "Logistics management",
+      "Protocol implementation",
+      "Space Between Spaces maintenance"
+    ],
+    "role": "The 'Operational' node - executes protocols and manages logistics",
+    "ensures": "Executes 'Commands' without ability to change Crown 'Logic'",
+    "temporal_scope": "3D - Physical, present, operational matters",
+    "individual_role": "Engages in Governance - trades, builds, accesses resources"
+  },
+  "INDIVIDUAL_ECONOMIC_PILLAR": {
+    "domain": "VALUE_APPLICATION_NODE",
+    "function": "VALUE_AGENCY",
+    "responsibilities": [
+      "Value proposition definition",
+      "Sovereign individual agency",
+      "Time and labor valuation",
+      "Creative output exchange",
+      "Resource allocation decisions",
+      "Economic participation"
+    ],
+    "role": "The 'Application' node - defines value-proposition and individual agency",
+    "ensures": "Individual defines what is valuable (time, labor, creative output, resources)",
+    "temporal_scope": "Present-future - current value creation and future potential",
+    "individual_role": "Creates/exchanges Value - defines worth, allocates resources, exercises agency"
+  }
+}
